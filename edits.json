@@ -1288,5 +1288,453 @@
     ]
    }
   ]
+ },
+ {
+  "slug": "gift-idea-suede-gloves",
+  "type": "guide",
+  "eyebrow": "Gift Idea · Christmas 2026",
+  "title": "Gift Idea: Suede Gloves",
+  "intro": "Soft brown suede gloves: the elegant everyday gift she will wear all winter. Every piece links to the retailer.",
+  "hero": "img/gi_hero_suede-gloves.jpg",
+  "outfits": [
+   {
+    "label": "The gift",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Suede Gloves",
+      "color": "Brown",
+      "price": "$27.99",
+      "img": "img/gg_1344417001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1344417001.html",
+      "why": "Soft brown suede gloves; an elegant everyday luxury."
+     }
+    ]
+   },
+   {
+    "label": "Pair it with",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Wide Scarf",
+      "color": "Cream",
+      "price": "$15.99",
+      "img": "img/gg_1367973001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1367973001.html",
+      "why": "A wide brushed scarf in cream to wrap like a shawl."
+     },
+     {
+      "brand": "H&M",
+      "name": "Wide Scarf",
+      "color": "Brown",
+      "price": "$15.99",
+      "img": "img/gg_1367973002.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1367973002.html",
+      "why": "A wide brushed scarf in chocolate brown, cosy and polished."
+     },
+     {
+      "brand": "H&M",
+      "name": "Shoulder Bag",
+      "color": "Taupe",
+      "price": "$39.99",
+      "img": "img/gg_1370937002.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1370937002.html",
+      "why": "A structured taupe shoulder bag for every day."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gift-idea-velvet-bow-pearl-drops",
+  "type": "guide",
+  "eyebrow": "Gift Idea · Christmas 2026",
+  "title": "Gift Idea: A Velvet Bow & Pearl Drops",
+  "intro": "A red velvet bow for half-up hair and small pearl drop earrings: two little gifts, instant Christmas. Every piece links to the retailer.",
+  "hero": "img/gi_hero_velvet-bow-pearl-drops.jpg",
+  "outfits": [
+   {
+    "label": "The gift",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Velvet Bow Hair Clip",
+      "color": "Red",
+      "price": "$7.99",
+      "img": "img/gg_1368855001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1368855001.html",
+      "why": "A red velvet bow for half-up hair; instant Christmas."
+     },
+     {
+      "brand": "H&M",
+      "name": "Teardrop Pendant Earrings",
+      "color": "Gold / pearl",
+      "price": "$5.49",
+      "img": "img/gg_1376125001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1376125001.html",
+      "why": "Small gold hoops with a pearl drop; festive yet wearable every day."
+     }
+    ]
+   },
+   {
+    "label": "Pair it with",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Bow Hair Clip",
+      "color": "Red tartan",
+      "price": "$7.99",
+      "img": "img/gg_1373486001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1373486001.html",
+      "why": "A tartan bow; the most romantic little gift."
+     },
+     {
+      "brand": "H&M",
+      "name": "Triple-Strand Beaded Necklace",
+      "color": "Burgundy",
+      "price": "$15.99",
+      "img": "img/gg_1371939001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371939001.html",
+      "why": "Three strands of deep red beads over a cream knit."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gift-idea-cashmere-sweater",
+  "type": "guide",
+  "eyebrow": "Gift Idea · Christmas 2026",
+  "title": "Gift Idea: A Brushed Cashmere Sweater",
+  "intro": "A camel brushed cashmere sweater for slow winter mornings. Every piece links to the retailer.",
+  "hero": "img/gi_hero_cashmere-sweater.jpg",
+  "outfits": [
+   {
+    "label": "The gift",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Brushed Cashmere Sweater",
+      "color": "Camel",
+      "price": "$139.00",
+      "img": "img/gg_1301181002.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1301181002.html",
+      "why": "Pure brushed cashmere with a soft halo; the sweater she will reach for all winter."
+     }
+    ]
+   },
+   {
+    "label": "Pair it with",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Cashmere Scarf",
+      "color": "Dark brown",
+      "price": "$99.00",
+      "img": "img/gg_1301780001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1301780001.html",
+      "why": "A long pure cashmere scarf with fringed ends; a classic that lasts years."
+     },
+     {
+      "brand": "H&M",
+      "name": "Cashmere Turtleneck Sweater",
+      "color": "Greige",
+      "price": "$139.00",
+      "img": "img/gg_1302587004.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1302587004.html",
+      "why": "A pure cashmere turtleneck in a quiet neutral that goes with everything she owns."
+     },
+     {
+      "brand": "H&M",
+      "name": "Fine-Knit Cashmere Sweater",
+      "color": "Mole",
+      "price": "$99.99",
+      "img": "img/gg_0951932054.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.0951932054.html",
+      "why": "Fine-knit cashmere crew in a soft mole; light enough to layer under a coat."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gift-idea-cashmere-scarf",
+  "type": "guide",
+  "eyebrow": "Gift Idea · Christmas 2026",
+  "title": "Gift Idea: A Cashmere Scarf",
+  "intro": "A long dark brown cashmere scarf with fringed ends, wrapped twice on snowy evenings. Every piece links to the retailer.",
+  "hero": "img/gi_hero_cashmere-scarf.jpg",
+  "outfits": [
+   {
+    "label": "The gift",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Cashmere Scarf",
+      "color": "Dark brown",
+      "price": "$99.00",
+      "img": "img/gg_1301780001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1301780001.html",
+      "why": "A long pure cashmere scarf with fringed ends; a classic that lasts years."
+     }
+    ]
+   },
+   {
+    "label": "Pair it with",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Suede Gloves",
+      "color": "Brown",
+      "price": "$27.99",
+      "img": "img/gg_1344417001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1344417001.html",
+      "why": "Soft brown suede gloves; an elegant everyday luxury."
+     },
+     {
+      "brand": "H&M",
+      "name": "Brushed Cashmere Sweater",
+      "color": "Camel",
+      "price": "$139.00",
+      "img": "img/gg_1301181002.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1301181002.html",
+      "why": "Pure brushed cashmere with a soft halo; the sweater she will reach for all winter."
+     },
+     {
+      "brand": "H&M",
+      "name": "Scarf",
+      "color": "Grey check",
+      "price": "$14.99",
+      "img": "img/gg_1359774004.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1359774004.html",
+      "why": "A fringed check scarf in quiet greys."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gift-idea-burgundy-bag",
+  "type": "guide",
+  "eyebrow": "Gift Idea · Christmas 2026",
+  "title": "Gift Idea: A Burgundy Shoulder Bag",
+  "intro": "A burgundy shoulder bag with a gold clasp that reads far more expensive than it is. Every piece links to the retailer.",
+  "hero": "img/gi_hero_burgundy-bag.jpg",
+  "outfits": [
+   {
+    "label": "The gift",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Shoulder Bag",
+      "color": "Burgundy",
+      "price": "$29.99",
+      "img": "img/gg_1353103001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1353103001.html",
+      "why": "A burgundy shoulder bag with a gold clasp; reads far more expensive than it is."
+     }
+    ]
+   },
+   {
+    "label": "Pair it with",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Teardrop Pendant Earrings",
+      "color": "Gold / pearl",
+      "price": "$5.49",
+      "img": "img/gg_1376125001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1376125001.html",
+      "why": "Small gold hoops with a pearl drop; festive yet wearable every day."
+     },
+     {
+      "brand": "H&M",
+      "name": "Triple-Strand Beaded Necklace",
+      "color": "Burgundy",
+      "price": "$15.99",
+      "img": "img/gg_1371939001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371939001.html",
+      "why": "Three strands of deep red beads over a cream knit."
+     },
+     {
+      "brand": "H&M",
+      "name": "Bucket Bag",
+      "color": "Dark brown",
+      "price": "$39.99",
+      "img": "img/gg_1342456003.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1342456003.html",
+      "why": "A clean structured bucket bag in dark brown."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gift-idea-crystal-drop-earrings",
+  "type": "guide",
+  "eyebrow": "Gift Idea · Christmas 2026",
+  "title": "Gift Idea: Crystal Drop Earrings",
+  "intro": "Long rhinestone drops made for party lights and red lipstick. Every piece links to the retailer.",
+  "hero": "img/gi_hero_crystal-drop-earrings.jpg",
+  "outfits": [
+   {
+    "label": "The gift",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Rhinestone Dangle Earrings",
+      "color": "Silver",
+      "price": "$9.99",
+      "img": "img/gg_1371510001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371510001.html",
+      "why": "Long rhinestone drops made for party lights."
+     }
+    ]
+   },
+   {
+    "label": "Pair it with",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Rhinestone Cluster Earrings",
+      "color": "Silver",
+      "price": "$5.49",
+      "img": "img/gg_1371361001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371361001.html",
+      "why": "Crystal cluster studs that catch every candle."
+     },
+     {
+      "brand": "H&M",
+      "name": "Layered Necklace",
+      "color": "Silver / pearl",
+      "price": "$19.99",
+      "img": "img/gg_1371705001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371705001.html",
+      "why": "Layers of pearls and fine chains to wear over black."
+     },
+     {
+      "brand": "H&M",
+      "name": "Embellished Handbag",
+      "color": "Black",
+      "price": "$39.99",
+      "img": "img/gg_1363080001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1363080001.html",
+      "why": "A beaded fringe evening bag that moves when she dances."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gift-idea-beaded-necklace",
+  "type": "guide",
+  "eyebrow": "Gift Idea · Christmas 2026",
+  "title": "Gift Idea: A Burgundy Beaded Necklace",
+  "intro": "Three strands of deep red beads over a cream knit, made for Christmas dinner. Every piece links to the retailer.",
+  "hero": "img/gi_hero_beaded-necklace.jpg",
+  "outfits": [
+   {
+    "label": "The gift",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Triple-Strand Beaded Necklace",
+      "color": "Burgundy",
+      "price": "$15.99",
+      "img": "img/gg_1371939001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371939001.html",
+      "why": "Three strands of deep red beads over a cream knit."
+     }
+    ]
+   },
+   {
+    "label": "Pair it with",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Hoop Earrings",
+      "color": "Red",
+      "price": "$6.99",
+      "img": "img/gg_1331004002.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1331004002.html",
+      "why": "Glossy red sculpted hoops; a small pop of colour."
+     },
+     {
+      "brand": "H&M",
+      "name": "Teardrop Pendant Earrings",
+      "color": "Gold / pearl",
+      "price": "$5.49",
+      "img": "img/gg_1376125001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1376125001.html",
+      "why": "Small gold hoops with a pearl drop; festive yet wearable every day."
+     },
+     {
+      "brand": "H&M",
+      "name": "Shoulder Bag",
+      "color": "Burgundy",
+      "price": "$29.99",
+      "img": "img/gg_1353103001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1353103001.html",
+      "why": "A burgundy shoulder bag with a gold clasp; reads far more expensive than it is."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gift-idea-star-brooches",
+  "type": "guide",
+  "eyebrow": "Gift Idea · Christmas 2026",
+  "title": "Gift Idea: Star Brooches",
+  "intro": "Three silver star brooches to pin on a winter coat lapel. Every piece links to the retailer.",
+  "hero": "img/gi_hero_star-brooches.jpg",
+  "outfits": [
+   {
+    "label": "The gift",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "3-Pack Brooches",
+      "color": "Silver",
+      "price": "$9.99",
+      "img": "img/gg_1371851001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371851001.html",
+      "why": "Three star brooches for a coat lapel or a velvet blazer."
+     }
+    ]
+   },
+   {
+    "label": "Pair it with",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Rhinestone Dangle Earrings",
+      "color": "Silver",
+      "price": "$9.99",
+      "img": "img/gg_1371510001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371510001.html",
+      "why": "Long rhinestone drops made for party lights."
+     },
+     {
+      "brand": "H&M",
+      "name": "Rhinestone Cluster Earrings",
+      "color": "Silver",
+      "price": "$5.49",
+      "img": "img/gg_1371361001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371361001.html",
+      "why": "Crystal cluster studs that catch every candle."
+     },
+     {
+      "brand": "H&M",
+      "name": "Velvet Bow Hair Clip",
+      "color": "Red",
+      "price": "$7.99",
+      "img": "img/gg_1368855001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1368855001.html",
+      "why": "A red velvet bow for half-up hair; instant Christmas."
+     }
+    ]
+   }
+  ]
  }
 ]
