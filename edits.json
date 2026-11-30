@@ -468,5 +468,825 @@
    "p83",
    "p84"
   ]
+ },
+ {
+  "slug": "gift-guide-for-her",
+  "type": "guide",
+  "eyebrow": "Gift Guide · Christmas 2026",
+  "title": "Christmas Gift Ideas for Her",
+  "intro": "Our Christmas gift guide for her, by the kind of woman she is: classic, party-loving, minimalist, romantic, cosy at heart, or shopping on a budget. Every piece links to the retailer.",
+  "hero": "img/gg_pin_v5gloves.jpg",
+  "outfits": [
+   {
+    "label": "The Classic Woman",
+    "img": "img/gg_pin_classic.jpg",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Cashmere Turtleneck Sweater",
+      "color": "Greige",
+      "price": "$139.00",
+      "img": "img/gg_1302587004.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1302587004.html",
+      "why": "A pure cashmere turtleneck in a quiet neutral that goes with everything she owns."
+     },
+     {
+      "brand": "H&M",
+      "name": "Shoulder Bag",
+      "color": "Burgundy",
+      "price": "$29.99",
+      "img": "img/gg_1353103001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1353103001.html",
+      "why": "A burgundy shoulder bag with a gold clasp; reads far more expensive than it is."
+     },
+     {
+      "brand": "H&M",
+      "name": "Teardrop Pendant Earrings",
+      "color": "Gold / pearl",
+      "price": "$5.49",
+      "img": "img/gg_1376125001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1376125001.html",
+      "why": "Small gold hoops with a pearl drop; festive yet wearable every day."
+     },
+     {
+      "brand": "H&M",
+      "name": "Suede Gloves",
+      "color": "Brown",
+      "price": "$27.99",
+      "img": "img/gg_1344417001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1344417001.html",
+      "why": "Soft brown suede gloves; an elegant everyday luxury."
+     },
+     {
+      "brand": "H&M",
+      "name": "Cashmere Scarf",
+      "color": "Dark brown",
+      "price": "$99.00",
+      "img": "img/gg_1301780001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1301780001.html",
+      "why": "A long pure cashmere scarf with fringed ends; a classic that lasts years."
+     },
+     {
+      "brand": "H&M",
+      "name": "Triple-Strand Beaded Necklace",
+      "color": "Burgundy",
+      "price": "$15.99",
+      "img": "img/gg_1371939001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371939001.html",
+      "why": "Three strands of deep red beads over a cream knit."
+     },
+     {
+      "brand": "H&M",
+      "name": "Velvet Bow Hair Clip",
+      "color": "Red",
+      "price": "$7.99",
+      "img": "img/gg_1368855001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1368855001.html",
+      "why": "A red velvet bow for half-up hair; instant Christmas."
+     }
+    ]
+   },
+   {
+    "label": "The Party Girl",
+    "img": "img/gg_pin_party.jpg",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Layered Necklace",
+      "color": "Silver / pearl",
+      "price": "$19.99",
+      "img": "img/gg_1371705001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371705001.html",
+      "why": "Layers of pearls and fine chains to wear over black."
+     },
+     {
+      "brand": "H&M",
+      "name": "Embellished Handbag",
+      "color": "Black",
+      "price": "$39.99",
+      "img": "img/gg_1363080001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1363080001.html",
+      "why": "A beaded fringe evening bag that moves when she dances."
+     },
+     {
+      "brand": "H&M",
+      "name": "Rhinestone Dangle Earrings",
+      "color": "Silver",
+      "price": "$9.99",
+      "img": "img/gg_1371510001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371510001.html",
+      "why": "Long rhinestone drops made for party lights."
+     },
+     {
+      "brand": "H&M",
+      "name": "Velvet Bow Hair Clip",
+      "color": "Red",
+      "price": "$7.99",
+      "img": "img/gg_1368855001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1368855001.html",
+      "why": "A red velvet bow for half-up hair; instant Christmas."
+     },
+     {
+      "brand": "H&M",
+      "name": "3-Pack Brooches",
+      "color": "Silver",
+      "price": "$9.99",
+      "img": "img/gg_1371851001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371851001.html",
+      "why": "Three star brooches for a coat lapel or a velvet blazer."
+     },
+     {
+      "brand": "H&M",
+      "name": "Rhinestone Cluster Earrings",
+      "color": "Silver",
+      "price": "$5.49",
+      "img": "img/gg_1371361001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371361001.html",
+      "why": "Crystal cluster studs that catch every candle."
+     },
+     {
+      "brand": "H&M",
+      "name": "Hoop Earrings",
+      "color": "Red",
+      "price": "$6.99",
+      "img": "img/gg_1331004002.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1331004002.html",
+      "why": "Glossy red sculpted hoops; a small pop of colour."
+     }
+    ]
+   },
+   {
+    "label": "The Minimalist",
+    "img": "img/gg_pin_minimalist.jpg",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Brushed Cashmere Cardigan",
+      "color": "Black",
+      "price": "$219.00",
+      "img": "img/gg_1351442001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1351442001.html",
+      "why": "A cropped brushed cashmere cardigan; the splurge she would never buy herself."
+     },
+     {
+      "brand": "H&M",
+      "name": "Shoulder Bag",
+      "color": "Black",
+      "price": "$35.99",
+      "img": "img/gg_1364989001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1364989001.html",
+      "why": "A soft black hobo bag that goes with everything."
+     },
+     {
+      "brand": "H&M",
+      "name": "Layered Necklace",
+      "color": "Gold",
+      "price": "$9.99",
+      "img": "img/gg_1381884001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1381884001.html",
+      "why": "A fine gold lariat; minimal and easy to wear daily."
+     },
+     {
+      "brand": "H&M",
+      "name": "Fine-Knit Cashmere Sweater",
+      "color": "Mole",
+      "price": "$99.99",
+      "img": "img/gg_0951932054.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.0951932054.html",
+      "why": "Fine-knit cashmere crew in a soft mole; light enough to layer under a coat."
+     },
+     {
+      "brand": "H&M",
+      "name": "Cashmere Scarf",
+      "color": "Dark brown",
+      "price": "$99.00",
+      "img": "img/gg_1301780001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1301780001.html",
+      "why": "A long pure cashmere scarf with fringed ends; a classic that lasts years."
+     },
+     {
+      "brand": "H&M",
+      "name": "Bucket Bag",
+      "color": "Dark brown",
+      "price": "$39.99",
+      "img": "img/gg_1342456003.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1342456003.html",
+      "why": "A clean structured bucket bag in dark brown."
+     },
+     {
+      "brand": "H&M",
+      "name": "Scarf",
+      "color": "Grey check",
+      "price": "$14.99",
+      "img": "img/gg_1359774004.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1359774004.html",
+      "why": "A fringed check scarf in quiet greys."
+     }
+    ]
+   },
+   {
+    "label": "The Romantic",
+    "img": "img/gg_pin_romantic.jpg",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Cashmere-Blend Turtleneck Sweater",
+      "color": "Light blue",
+      "price": "$55.99",
+      "img": "img/gg_1237772014.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1237772014.html",
+      "why": "A slim cashmere-blend turtleneck in winter sky blue."
+     },
+     {
+      "brand": "H&M",
+      "name": "Shoulder Bag",
+      "color": "Burgundy",
+      "price": "$29.99",
+      "img": "img/gg_1353103001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1353103001.html",
+      "why": "A burgundy shoulder bag with a gold clasp; reads far more expensive than it is."
+     },
+     {
+      "brand": "H&M",
+      "name": "Teardrop Pendant Earrings",
+      "color": "Gold / pearl",
+      "price": "$5.49",
+      "img": "img/gg_1376125001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1376125001.html",
+      "why": "Small gold hoops with a pearl drop; festive yet wearable every day."
+     },
+     {
+      "brand": "H&M",
+      "name": "Bow Hair Clip",
+      "color": "Red tartan",
+      "price": "$7.99",
+      "img": "img/gg_1373486001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1373486001.html",
+      "why": "A tartan bow; the most romantic little gift."
+     },
+     {
+      "brand": "H&M",
+      "name": "Fine-Knit Scarf",
+      "color": "Red",
+      "price": "$14.99",
+      "img": "img/gg_1308919013.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1308919013.html",
+      "why": "A fine-knit red kerchief scarf to tie at the neck."
+     },
+     {
+      "brand": "H&M",
+      "name": "Jacquard-Knit Triangle Scarf",
+      "color": "Cream",
+      "price": "$15.99",
+      "img": "img/gg_1380951003.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1380951003.html",
+      "why": "A cream jacquard kerchief to knot at the neck."
+     },
+     {
+      "brand": "H&M",
+      "name": "Hoop Earrings",
+      "color": "Red",
+      "price": "$6.99",
+      "img": "img/gg_1331004002.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1331004002.html",
+      "why": "Glossy red sculpted hoops; a small pop of colour."
+     }
+    ]
+   },
+   {
+    "label": "The Cosy Weekend",
+    "img": "img/gg_hero_cosy.jpg",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Cashmere-Blend Turtleneck Sweater",
+      "color": "Light blue",
+      "price": "$55.99",
+      "img": "img/gg_1237772014.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1237772014.html",
+      "why": "A slim cashmere-blend turtleneck in winter sky blue."
+     },
+     {
+      "brand": "H&M",
+      "name": "Wide Scarf",
+      "color": "Brown",
+      "price": "$15.99",
+      "img": "img/gg_1367973002.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1367973002.html",
+      "why": "A wide brushed scarf in chocolate brown, cosy and polished."
+     },
+     {
+      "brand": "H&M",
+      "name": "Suede Gloves",
+      "color": "Brown",
+      "price": "$27.99",
+      "img": "img/gg_1344417001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1344417001.html",
+      "why": "Soft brown suede gloves; an elegant everyday luxury."
+     },
+     {
+      "brand": "H&M",
+      "name": "Shoulder Bag",
+      "color": "Taupe",
+      "price": "$39.99",
+      "img": "img/gg_1370937002.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1370937002.html",
+      "why": "A structured taupe shoulder bag for every day."
+     }
+    ]
+   },
+   {
+    "label": "Gifts Under $50",
+    "img": "img/gg_hero_u50.jpg",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Cashmere-Blend Boat-Neck Top",
+      "color": "Dark grey",
+      "price": "$35.99",
+      "img": "img/gg_1361714001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1361714001.html",
+      "why": "A cashmere-blend boat-neck top in charcoal."
+     },
+     {
+      "brand": "H&M",
+      "name": "Wide Scarf",
+      "color": "Cream",
+      "price": "$15.99",
+      "img": "img/gg_1367973001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1367973001.html",
+      "why": "A wide brushed scarf in cream to wrap like a shawl."
+     },
+     {
+      "brand": "H&M",
+      "name": "Suede Gloves",
+      "color": "Brown",
+      "price": "$27.99",
+      "img": "img/gg_1344417001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1344417001.html",
+      "why": "Soft brown suede gloves; an elegant everyday luxury."
+     },
+     {
+      "brand": "H&M",
+      "name": "Shoulder Bag",
+      "color": "Black",
+      "price": "$35.99",
+      "img": "img/gg_1364989001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1364989001.html",
+      "why": "A soft black hobo bag that goes with everything."
+     },
+     {
+      "brand": "H&M",
+      "name": "Teardrop Pendant Earrings",
+      "color": "Gold / pearl",
+      "price": "$5.49",
+      "img": "img/gg_1376125001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1376125001.html",
+      "why": "Small gold hoops with a pearl drop; festive yet wearable every day."
+     },
+     {
+      "brand": "H&M",
+      "name": "Velvet Bow Hair Clip",
+      "color": "Red",
+      "price": "$7.99",
+      "img": "img/gg_1368855001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1368855001.html",
+      "why": "A red velvet bow for half-up hair; instant Christmas."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gift-guide-classic-woman",
+  "type": "guide",
+  "eyebrow": "Gift Guide · Christmas 2026",
+  "title": "Gift Guide for the Classic Woman",
+  "intro": "A cashmere turtleneck, a burgundy bag with a gold clasp, pearl drops, suede gloves, a cashmere scarf, red beads and a velvet bow. Timeless gifts for the woman who dresses for herself. Every piece links to the retailer.",
+  "hero": "img/gg_pin_classic.jpg",
+  "outfits": [
+   {
+    "label": "The Classic Woman",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Cashmere Turtleneck Sweater",
+      "color": "Greige",
+      "price": "$139.00",
+      "img": "img/gg_1302587004.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1302587004.html",
+      "why": "A pure cashmere turtleneck in a quiet neutral that goes with everything she owns."
+     },
+     {
+      "brand": "H&M",
+      "name": "Shoulder Bag",
+      "color": "Burgundy",
+      "price": "$29.99",
+      "img": "img/gg_1353103001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1353103001.html",
+      "why": "A burgundy shoulder bag with a gold clasp; reads far more expensive than it is."
+     },
+     {
+      "brand": "H&M",
+      "name": "Teardrop Pendant Earrings",
+      "color": "Gold / pearl",
+      "price": "$5.49",
+      "img": "img/gg_1376125001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1376125001.html",
+      "why": "Small gold hoops with a pearl drop; festive yet wearable every day."
+     },
+     {
+      "brand": "H&M",
+      "name": "Suede Gloves",
+      "color": "Brown",
+      "price": "$27.99",
+      "img": "img/gg_1344417001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1344417001.html",
+      "why": "Soft brown suede gloves; an elegant everyday luxury."
+     },
+     {
+      "brand": "H&M",
+      "name": "Cashmere Scarf",
+      "color": "Dark brown",
+      "price": "$99.00",
+      "img": "img/gg_1301780001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1301780001.html",
+      "why": "A long pure cashmere scarf with fringed ends; a classic that lasts years."
+     },
+     {
+      "brand": "H&M",
+      "name": "Triple-Strand Beaded Necklace",
+      "color": "Burgundy",
+      "price": "$15.99",
+      "img": "img/gg_1371939001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371939001.html",
+      "why": "Three strands of deep red beads over a cream knit."
+     },
+     {
+      "brand": "H&M",
+      "name": "Velvet Bow Hair Clip",
+      "color": "Red",
+      "price": "$7.99",
+      "img": "img/gg_1368855001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1368855001.html",
+      "why": "A red velvet bow for half-up hair; instant Christmas."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gift-guide-party-girl",
+  "type": "guide",
+  "eyebrow": "Gift Guide · Christmas 2026",
+  "title": "Gift Guide for the Party Girl",
+  "intro": "Pearl layers, a beaded fringe bag, rhinestone drops, a velvet bow, star brooches, crystal studs and red hoops. Sparkle for every party of the season. Every piece links to the retailer.",
+  "hero": "img/gg_pin_party.jpg",
+  "outfits": [
+   {
+    "label": "The Party Girl",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Layered Necklace",
+      "color": "Silver / pearl",
+      "price": "$19.99",
+      "img": "img/gg_1371705001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371705001.html",
+      "why": "Layers of pearls and fine chains to wear over black."
+     },
+     {
+      "brand": "H&M",
+      "name": "Embellished Handbag",
+      "color": "Black",
+      "price": "$39.99",
+      "img": "img/gg_1363080001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1363080001.html",
+      "why": "A beaded fringe evening bag that moves when she dances."
+     },
+     {
+      "brand": "H&M",
+      "name": "Rhinestone Dangle Earrings",
+      "color": "Silver",
+      "price": "$9.99",
+      "img": "img/gg_1371510001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371510001.html",
+      "why": "Long rhinestone drops made for party lights."
+     },
+     {
+      "brand": "H&M",
+      "name": "Velvet Bow Hair Clip",
+      "color": "Red",
+      "price": "$7.99",
+      "img": "img/gg_1368855001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1368855001.html",
+      "why": "A red velvet bow for half-up hair; instant Christmas."
+     },
+     {
+      "brand": "H&M",
+      "name": "3-Pack Brooches",
+      "color": "Silver",
+      "price": "$9.99",
+      "img": "img/gg_1371851001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371851001.html",
+      "why": "Three star brooches for a coat lapel or a velvet blazer."
+     },
+     {
+      "brand": "H&M",
+      "name": "Rhinestone Cluster Earrings",
+      "color": "Silver",
+      "price": "$5.49",
+      "img": "img/gg_1371361001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1371361001.html",
+      "why": "Crystal cluster studs that catch every candle."
+     },
+     {
+      "brand": "H&M",
+      "name": "Hoop Earrings",
+      "color": "Red",
+      "price": "$6.99",
+      "img": "img/gg_1331004002.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1331004002.html",
+      "why": "Glossy red sculpted hoops; a small pop of colour."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gift-guide-minimalist",
+  "type": "guide",
+  "eyebrow": "Gift Guide · Christmas 2026",
+  "title": "Gift Guide for the Minimalist",
+  "intro": "A brushed cashmere cardigan, a soft black hobo, a fine gold lariat, fine-knit cashmere, a cashmere scarf, a bucket bag and a grey check scarf. Few, quiet, perfect pieces. Every piece links to the retailer.",
+  "hero": "img/gg_pin_minimalist.jpg",
+  "outfits": [
+   {
+    "label": "The Minimalist",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Brushed Cashmere Cardigan",
+      "color": "Black",
+      "price": "$219.00",
+      "img": "img/gg_1351442001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1351442001.html",
+      "why": "A cropped brushed cashmere cardigan; the splurge she would never buy herself."
+     },
+     {
+      "brand": "H&M",
+      "name": "Shoulder Bag",
+      "color": "Black",
+      "price": "$35.99",
+      "img": "img/gg_1364989001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1364989001.html",
+      "why": "A soft black hobo bag that goes with everything."
+     },
+     {
+      "brand": "H&M",
+      "name": "Layered Necklace",
+      "color": "Gold",
+      "price": "$9.99",
+      "img": "img/gg_1381884001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1381884001.html",
+      "why": "A fine gold lariat; minimal and easy to wear daily."
+     },
+     {
+      "brand": "H&M",
+      "name": "Fine-Knit Cashmere Sweater",
+      "color": "Mole",
+      "price": "$99.99",
+      "img": "img/gg_0951932054.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.0951932054.html",
+      "why": "Fine-knit cashmere crew in a soft mole; light enough to layer under a coat."
+     },
+     {
+      "brand": "H&M",
+      "name": "Cashmere Scarf",
+      "color": "Dark brown",
+      "price": "$99.00",
+      "img": "img/gg_1301780001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1301780001.html",
+      "why": "A long pure cashmere scarf with fringed ends; a classic that lasts years."
+     },
+     {
+      "brand": "H&M",
+      "name": "Bucket Bag",
+      "color": "Dark brown",
+      "price": "$39.99",
+      "img": "img/gg_1342456003.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1342456003.html",
+      "why": "A clean structured bucket bag in dark brown."
+     },
+     {
+      "brand": "H&M",
+      "name": "Scarf",
+      "color": "Grey check",
+      "price": "$14.99",
+      "img": "img/gg_1359774004.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1359774004.html",
+      "why": "A fringed check scarf in quiet greys."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gift-guide-romantic",
+  "type": "guide",
+  "eyebrow": "Gift Guide · Christmas 2026",
+  "title": "Gift Guide for the Romantic",
+  "intro": "A sky-blue turtleneck, a burgundy bag, pearl drops, a tartan bow, a red kerchief, a cream jacquard scarf and red hoops. Soft colour, bows and little details. Every piece links to the retailer.",
+  "hero": "img/gg_pin_romantic.jpg",
+  "outfits": [
+   {
+    "label": "The Romantic",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Cashmere-Blend Turtleneck Sweater",
+      "color": "Light blue",
+      "price": "$55.99",
+      "img": "img/gg_1237772014.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1237772014.html",
+      "why": "A slim cashmere-blend turtleneck in winter sky blue."
+     },
+     {
+      "brand": "H&M",
+      "name": "Shoulder Bag",
+      "color": "Burgundy",
+      "price": "$29.99",
+      "img": "img/gg_1353103001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1353103001.html",
+      "why": "A burgundy shoulder bag with a gold clasp; reads far more expensive than it is."
+     },
+     {
+      "brand": "H&M",
+      "name": "Teardrop Pendant Earrings",
+      "color": "Gold / pearl",
+      "price": "$5.49",
+      "img": "img/gg_1376125001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1376125001.html",
+      "why": "Small gold hoops with a pearl drop; festive yet wearable every day."
+     },
+     {
+      "brand": "H&M",
+      "name": "Bow Hair Clip",
+      "color": "Red tartan",
+      "price": "$7.99",
+      "img": "img/gg_1373486001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1373486001.html",
+      "why": "A tartan bow; the most romantic little gift."
+     },
+     {
+      "brand": "H&M",
+      "name": "Fine-Knit Scarf",
+      "color": "Red",
+      "price": "$14.99",
+      "img": "img/gg_1308919013.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1308919013.html",
+      "why": "A fine-knit red kerchief scarf to tie at the neck."
+     },
+     {
+      "brand": "H&M",
+      "name": "Jacquard-Knit Triangle Scarf",
+      "color": "Cream",
+      "price": "$15.99",
+      "img": "img/gg_1380951003.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1380951003.html",
+      "why": "A cream jacquard kerchief to knot at the neck."
+     },
+     {
+      "brand": "H&M",
+      "name": "Hoop Earrings",
+      "color": "Red",
+      "price": "$6.99",
+      "img": "img/gg_1331004002.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1331004002.html",
+      "why": "Glossy red sculpted hoops; a small pop of colour."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "cosy-weekend-gift-guide",
+  "type": "guide",
+  "eyebrow": "Gift Guide · Christmas 2026",
+  "title": "The Cosy Weekend Gift Guide",
+  "intro": "Wear-it-now gifts for slow winter mornings: a cashmere-blend turtleneck, a brushed wide scarf, suede gloves and a structured shoulder bag. Every piece links to the retailer.",
+  "hero": "img/gg_hero_cosy.jpg",
+  "outfits": [
+   {
+    "label": "The Cosy Weekend",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Cashmere-Blend Turtleneck Sweater",
+      "color": "Light blue",
+      "price": "$55.99",
+      "img": "img/gg_1237772014.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1237772014.html",
+      "why": "A slim cashmere-blend turtleneck in winter sky blue."
+     },
+     {
+      "brand": "H&M",
+      "name": "Wide Scarf",
+      "color": "Brown",
+      "price": "$15.99",
+      "img": "img/gg_1367973002.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1367973002.html",
+      "why": "A wide brushed scarf in chocolate brown, cosy and polished."
+     },
+     {
+      "brand": "H&M",
+      "name": "Suede Gloves",
+      "color": "Brown",
+      "price": "$27.99",
+      "img": "img/gg_1344417001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1344417001.html",
+      "why": "Soft brown suede gloves; an elegant everyday luxury."
+     },
+     {
+      "brand": "H&M",
+      "name": "Shoulder Bag",
+      "color": "Taupe",
+      "price": "$39.99",
+      "img": "img/gg_1370937002.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1370937002.html",
+      "why": "A structured taupe shoulder bag for every day."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "gifts-under-50-for-her",
+  "type": "guide",
+  "eyebrow": "Gift Guide · Christmas 2026",
+  "title": "Christmas Gifts for Her Under $50",
+  "intro": "Everything she is wearing, all under $50: a cashmere-blend top, a cream wide scarf, suede gloves, a black hobo bag, pearl drop earrings and a velvet bow. Every piece links to the retailer.",
+  "hero": "img/gg_hero_u50.jpg",
+  "outfits": [
+   {
+    "label": "Gifts Under $50",
+    "pieces": [
+     {
+      "brand": "H&M",
+      "name": "Cashmere-Blend Boat-Neck Top",
+      "color": "Dark grey",
+      "price": "$35.99",
+      "img": "img/gg_1361714001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1361714001.html",
+      "why": "A cashmere-blend boat-neck top in charcoal."
+     },
+     {
+      "brand": "H&M",
+      "name": "Wide Scarf",
+      "color": "Cream",
+      "price": "$15.99",
+      "img": "img/gg_1367973001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1367973001.html",
+      "why": "A wide brushed scarf in cream to wrap like a shawl."
+     },
+     {
+      "brand": "H&M",
+      "name": "Suede Gloves",
+      "color": "Brown",
+      "price": "$27.99",
+      "img": "img/gg_1344417001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1344417001.html",
+      "why": "Soft brown suede gloves; an elegant everyday luxury."
+     },
+     {
+      "brand": "H&M",
+      "name": "Shoulder Bag",
+      "color": "Black",
+      "price": "$35.99",
+      "img": "img/gg_1364989001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1364989001.html",
+      "why": "A soft black hobo bag that goes with everything."
+     },
+     {
+      "brand": "H&M",
+      "name": "Teardrop Pendant Earrings",
+      "color": "Gold / pearl",
+      "price": "$5.49",
+      "img": "img/gg_1376125001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1376125001.html",
+      "why": "Small gold hoops with a pearl drop; festive yet wearable every day."
+     },
+     {
+      "brand": "H&M",
+      "name": "Velvet Bow Hair Clip",
+      "color": "Red",
+      "price": "$7.99",
+      "img": "img/gg_1368855001.jpg",
+      "url": "https://www2.hm.com/en_us/productpage.1368855001.html",
+      "why": "A red velvet bow for half-up hair; instant Christmas."
+     }
+    ]
+   }
+  ]
  }
 ]
