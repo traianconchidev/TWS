@@ -5413,5 +5413,1396 @@
       }
     ],
     "validUntil": "2027-02-15"
+  },
+  {
+    "id": "p92",
+    "n": "TWS-P92",
+    "category": "Off-Duty Casual",
+    "sub": "Chocolate wool & ecru bouclé.",
+    "hero": "img/p92_model.jpg",
+    "note": "A chocolate oversized wool coat over an ecru bouclé turtleneck, dark straight jeans and suede block-heel boots, with a big brown shopper. A coffee and a bookshop on a cold morning.",
+    "occasions": [
+      "Weekend coffee",
+      "Bookshop stroll",
+      "City walk"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Chocolate",
+        "img": "img/p92_1.jpg",
+        "name": "Handmade Oversized Wool Coat",
+        "price": "£139.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47081498/32/00",
+        "why": "The outer layer that sets the whole look."
+      },
+      {
+        "brand": "Mango",
+        "color": "Ecru",
+        "img": "img/p92_2.jpg",
+        "name": "Bouclé Turtleneck Sweater",
+        "price": "£46.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37007796/05/00",
+        "why": "A soft knit layer for cold days."
+      },
+      {
+        "brand": "Mango",
+        "color": "Dark blue",
+        "img": "img/p92_3.jpg",
+        "name": "Mid-Rise Straight Jeans",
+        "price": "£45.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37075850/TO/00",
+        "why": "Denim that keeps it relaxed and wearable."
+      },
+      {
+        "brand": "Mango",
+        "color": "Chocolate",
+        "img": "img/p92_4.jpg",
+        "name": "Suede Block-Heel Boots",
+        "price": "£59.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37015989/32/00",
+        "why": "The boot that grounds the outfit."
+      },
+      {
+        "brand": "Mango",
+        "color": "Chocolate",
+        "img": "img/p92_5.jpg",
+        "name": "Large Shopper Bag",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47051472/32/00",
+        "why": "Room for the day, carried by hand."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p93",
+    "n": "TWS-P93",
+    "category": "Off-Duty Casual",
+    "sub": "Grey hoodie under a black coat.",
+    "hero": "img/p93_model.jpg",
+    "note": "A grey hoodie under a black double-breasted coat, stirrup leggings and Samba sneakers, with a felted cap, long leather gloves and oval sunglasses. Sporty and polished for weekend errands.",
+    "occasions": [
+      "Weekend errands",
+      "Coffee run",
+      "Market morning"
+    ],
+    "pieces": [
+      {
+        "brand": "H&M",
+        "color": "Light grey marl",
+        "img": "img/p93_1.jpg",
+        "name": "Hoodie",
+        "price": "£19.99",
+        "url": "https://www2.hm.com/en_gb/productpage.1307896003.html",
+        "why": "The easy off-duty layer under the coat."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p93_2.jpg",
+        "name": "Double-Breasted Wool-Blend Coat",
+        "price": "£109.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47031343/99/00",
+        "why": "The outer layer that sets the whole look."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p93_3.jpg",
+        "name": "Stirrup Leggings",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47051437/99/00",
+        "why": "A slim black base that lengthens the leg."
+      },
+      {
+        "brand": "adidas",
+        "color": "Cloud White / Core Black",
+        "img": "img/p93_4.jpg",
+        "name": "Samba OG Shoes",
+        "price": "£95.00",
+        "url": "https://www.adidas.co.uk/samba-og-shoes/B75806.html",
+        "why": "The classic sneaker with a retro edge."
+      },
+      {
+        "brand": "H&M",
+        "color": "Grey",
+        "img": "img/p93_5.jpg",
+        "name": "Felted Cap",
+        "price": "£19.99",
+        "url": "https://www2.hm.com/en_gb/productpage.1356353003.html",
+        "why": "A casual cap for weekend errands."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p93_6.jpg",
+        "name": "Long Tanned Leather Gloves",
+        "price": "£45.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37047906/99/00",
+        "why": "Long leather gloves for winter polish."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p93_7.jpg",
+        "name": "Oval Sunglasses",
+        "price": "£19.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47031327/99/00",
+        "why": "Dark lenses for low winter sun."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p94",
+    "n": "TWS-P94",
+    "category": "Off-Duty Casual",
+    "sub": "Cable knit & a paisley scarf.",
+    "hero": "img/p94_model.jpg",
+    "note": "An ecru cable-knit jumper with a navy paisley scarf, dark straight jeans and black penny loafers, with a quilted shoulder bag. A coffee on the museum steps.",
+    "occasions": [
+      "Museum visit",
+      "Weekend coffee",
+      "City walk"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Ecru",
+        "img": "img/p94_1.jpg",
+        "name": "Cable-Knit Crew-Neck Jumper",
+        "price": "£36.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37007828/05/00",
+        "why": "A soft knit layer for cold days."
+      },
+      {
+        "brand": "Mango",
+        "color": "Navy",
+        "img": "img/p94_2.jpg",
+        "name": "Paisley Print Scarf",
+        "price": "£12.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37092533/56/00",
+        "why": "A printed scarf for colour at the neck."
+      },
+      {
+        "brand": "Mango",
+        "color": "Dark blue",
+        "img": "img/p94_3.jpg",
+        "name": "High-Waist Straight Jeans",
+        "price": "£25.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37085851/TO/00",
+        "why": "Denim that keeps it relaxed and wearable."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p94_4.jpg",
+        "name": "Leather Penny Loafers",
+        "price": "£89.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37095148/99/00",
+        "why": "Polished flats for long days on foot."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p94_5.jpg",
+        "name": "Quilted Shoulder Bag",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37026368/99/00",
+        "why": "Room for the day, carried by hand."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p95",
+    "n": "TWS-P95",
+    "category": "Off-Duty Casual",
+    "sub": "Ecru cable knit & tall rain boots.",
+    "hero": "img/p95_model.jpg",
+    "note": "An ecru cable-knit jumper belted at the waist, a fringed scarf, stirrup leggings and ribbed socks in tall black rain boots, with long leather gloves. A rainy winter walk.",
+    "occasions": [
+      "Rainy walk",
+      "Weekend in the country",
+      "Market morning"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Ecru",
+        "img": "img/p95_1.jpg",
+        "name": "Cable-Knit Crew-Neck Jumper",
+        "price": "£36.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37007828/05/00",
+        "why": "A soft knit layer for cold days."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p95_2.jpg",
+        "name": "Oval Buckle Belt",
+        "price": "£17.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37071331/99/00",
+        "why": "Marks the waist and finishes the line."
+      },
+      {
+        "brand": "Mango",
+        "color": "Ecru",
+        "img": "img/p95_3.jpg",
+        "name": "Fringed Edge Scarf",
+        "price": "£22.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37195171/05/00",
+        "why": "A printed scarf for colour at the neck."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p95_4.jpg",
+        "name": "Stirrup Leggings",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47051437/99/00",
+        "why": "A slim black base that lengthens the leg."
+      },
+      {
+        "brand": "Mango",
+        "color": "Charcoal",
+        "img": "img/p95_5.jpg",
+        "name": "Ribbed Socks",
+        "price": "£12.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37072935/95/00",
+        "why": "Ribbed socks peeking above the boot."
+      },
+      {
+        "brand": "Hunter",
+        "color": "Black",
+        "img": "img/p95_6.jpg",
+        "name": "Original Tall Wellington Boots",
+        "price": "£125.00",
+        "url": "https://hunterboots.co.uk/products/womens-original-tall-wellington-boots-wft1000rma-blk",
+        "why": "The boot that grounds the outfit."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p95_7.jpg",
+        "name": "Long Tanned Leather Gloves",
+        "price": "£45.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37047906/99/00",
+        "why": "Long leather gloves for winter polish."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p96",
+    "n": "TWS-P96",
+    "category": "9 to 5 Luxe",
+    "sub": "Grey suiting & black turtleneck.",
+    "hero": "img/p96_model.jpg",
+    "note": "A grey wool blazer over a black turtleneck, grey seamed trousers with an oval-buckle belt, black buckle loafers, gold hoops and a maxi-link necklace. Quiet power for the office.",
+    "occasions": [
+      "Office day",
+      "Client meeting",
+      "Presentation"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Grey",
+        "img": "img/p96_1.jpg",
+        "name": "Wool Suit Blazer",
+        "price": "£109.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37056364/92/00",
+        "why": "Sharp tailoring that makes it work-ready."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p96_2.jpg",
+        "name": "Turtleneck Knitted Sweater",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37017793/99/00",
+        "why": "A soft knit layer for cold days."
+      },
+      {
+        "brand": "Mango",
+        "color": "Grey",
+        "img": "img/p96_3.jpg",
+        "name": "Straight-Leg Trousers with Seam Detail",
+        "price": "£32.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37035883/92/00",
+        "why": "Clean tailored trousers with a long line."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p96_4.jpg",
+        "name": "Oval Buckle Belt",
+        "price": "£17.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37071331/99/00",
+        "why": "Marks the waist and finishes the line."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p96_5.jpg",
+        "name": "Leather Loafer with Buckle",
+        "price": "£59.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37044430/99/00",
+        "why": "Polished flats for long days on foot."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p96_6.jpg",
+        "name": "Hoop Earrings",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47071459/OR/00",
+        "why": "Small gold hoops for every day."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p96_7.jpg",
+        "name": "Maxi-Link Necklace",
+        "price": "£22.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37064450/OR/00",
+        "why": "Jewellery worn on show over the knit."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p97",
+    "n": "TWS-P97",
+    "category": "9 to 5 Luxe",
+    "sub": "Blue stripes & a burgundy tie.",
+    "hero": "img/p97_model.jpg",
+    "note": "A blue striped shirt with a burgundy silk tie worn as a belt, navy straight trousers, burgundy penny loafers and gold hoops. A preppy twist for the office.",
+    "occasions": [
+      "Office day",
+      "Lunch meeting",
+      "Creative office"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Blue",
+        "img": "img/p97_1.jpg",
+        "name": "100% Cotton Striped Shirt",
+        "price": "£32.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37091467/52/00",
+        "why": "The collar that frames the face."
+      },
+      {
+        "brand": "Mango",
+        "color": "Burgundy",
+        "img": "img/p97_2.jpg",
+        "name": "Printed Silk Tie",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/men/ties--bow-ties-and-handkerchiefs/ties/printed-silk-tie/37021430/78/00",
+        "why": "A borrowed-from-the-boys detail worn as a belt."
+      },
+      {
+        "brand": "Mango",
+        "color": "Navy",
+        "img": "img/p97_3.jpg",
+        "name": "Straight Mid-Rise Trousers",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37095181/56/00",
+        "why": "Clean tailored trousers with a long line."
+      },
+      {
+        "brand": "Mango",
+        "color": "Burgundy",
+        "img": "img/p97_4.jpg",
+        "name": "Leather Penny Loafers",
+        "price": "£89.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47061331/78/00",
+        "why": "Polished flats for long days on foot."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p97_5.jpg",
+        "name": "Hoop Earrings",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47071459/OR/00",
+        "why": "Small gold hoops for every day."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p98",
+    "n": "TWS-P98",
+    "category": "9 to 5 Luxe",
+    "sub": "Brown belted coat & black midi.",
+    "hero": "img/p98_model.jpg",
+    "note": "A brown belted wool coat over a black turtleneck, a flared black midi skirt with a chocolate leather belt, tall black boots, a structured brown tote and a gold chain necklace. Winter office elegance.",
+    "occasions": [
+      "Office day",
+      "Client meeting",
+      "After-work dinner"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Brown",
+        "img": "img/p98_1.jpg",
+        "name": "Manteco Wool Coat with Belt",
+        "price": "£179.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37038641/30/00",
+        "why": "The outer layer that sets the whole look."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p98_2.jpg",
+        "name": "Turtleneck Knitted Sweater",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37017793/99/00",
+        "why": "A soft knit layer for cold days."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p98_3.jpg",
+        "name": "Flared Midi Skirt",
+        "price": "£39.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47052545/99/00",
+        "why": "A midi length that moves when she walks."
+      },
+      {
+        "brand": "Mango",
+        "color": "Chocolate",
+        "img": "img/p98_4.jpg",
+        "name": "100% Bovine Leather Belt",
+        "price": "£22.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37062906/32/00",
+        "why": "Marks the waist and finishes the line."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p98_5.jpg",
+        "name": "Tall Leather Block-Heel Boot",
+        "price": "£139.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37096324/99/00",
+        "why": "The boot that grounds the outfit."
+      },
+      {
+        "brand": "Mango",
+        "color": "Brown",
+        "img": "img/p98_6.jpg",
+        "name": "Structured Flap Tote Bag",
+        "price": "£55.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47021400/35/00",
+        "why": "Room for the day, carried by hand."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p98_7.jpg",
+        "name": "Maxi Chain Necklace",
+        "price": "£17.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37054445/OR/00",
+        "why": "Jewellery worn on show over the knit."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p99",
+    "n": "TWS-P99",
+    "category": "9 to 5 Luxe",
+    "sub": "Black blazer, pearls & wide jeans.",
+    "hero": "img/p99_model.jpg",
+    "note": "A black fitted blazer tied with a polka-dot scarf, wide-leg jeans, layered pearls, a black tweed flap bag and penny loafers. Smart-casual Friday at the office.",
+    "occasions": [
+      "Casual Friday",
+      "Office day",
+      "After-work drinks"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p99_1.jpg",
+        "name": "Fitted Suit Blazer",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47071448/99/00",
+        "why": "Sharp tailoring that makes it work-ready."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p99_2.jpg",
+        "name": "Jacquard Polka Dot Scarf",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37034414/99/00",
+        "why": "A printed scarf for colour at the neck."
+      },
+      {
+        "brand": "Mango",
+        "color": "Dark blue",
+        "img": "img/p99_3.jpg",
+        "name": "High-Waisted Wideleg Jeans",
+        "price": "£39.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37004100/TO/00",
+        "why": "Denim that keeps it relaxed and wearable."
+      },
+      {
+        "brand": "Mango",
+        "color": "White",
+        "img": "img/p99_4.jpg",
+        "name": "Mixed Pearl Necklace",
+        "price": "£22.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37094454/01/00",
+        "why": "Jewellery worn on show over the knit."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p99_5.jpg",
+        "name": "Tweed Flap Bag",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37057807/99/00",
+        "why": "Room for the day, carried by hand."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p99_6.jpg",
+        "name": "Leather Penny Loafers",
+        "price": "£89.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37095148/99/00",
+        "why": "Polished flats for long days on foot."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p100",
+    "n": "TWS-P100",
+    "category": "9 to 5 Luxe",
+    "sub": "Navy stripes & beige pleats.",
+    "hero": "img/p100_model.jpg",
+    "note": "A navy striped shirt with beige pleated trousers, a geometric foulard knotted at the waist, beige nubuck loafers and gold hoops, a navy blazer carried in hand. A bright winter day in the city.",
+    "occasions": [
+      "Office day",
+      "Lunch meeting",
+      "City walk"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Dark navy",
+        "img": "img/p100_1.jpg",
+        "name": "Fitted Suit Blazer",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47071448/69/00",
+        "why": "Sharp tailoring that makes it work-ready."
+      },
+      {
+        "brand": "Mango",
+        "color": "Navy",
+        "img": "img/p100_2.jpg",
+        "name": "Striped Straight Shirt",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37055854/56/00",
+        "why": "The collar that frames the face."
+      },
+      {
+        "brand": "Mango",
+        "color": "Beige",
+        "img": "img/p100_3.jpg",
+        "name": "Straight-Leg Cotton Pleated Trousers",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37065176/08/00",
+        "why": "Clean tailored trousers with a long line."
+      },
+      {
+        "brand": "Mango",
+        "color": "Ecru",
+        "img": "img/p100_4.jpg",
+        "name": "Geometric Printed Foulard",
+        "price": "£8.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37061506/05/00",
+        "why": "A printed scarf for colour at the neck."
+      },
+      {
+        "brand": "Mango",
+        "color": "Beige",
+        "img": "img/p100_5.jpg",
+        "name": "Nubuck Leather Penny Loafer",
+        "price": "£59.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37061343/08/00",
+        "why": "Polished flats for long days on foot."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p100_6.jpg",
+        "name": "Hoop Earrings",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47071459/OR/00",
+        "why": "Small gold hoops for every day."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p101",
+    "n": "TWS-P101",
+    "category": "9 to 5 Luxe",
+    "sub": "Navy coat & charcoal knit.",
+    "hero": "img/p101_model.jpg",
+    "note": "A navy double-breasted wool coat over a charcoal mock-neck knit, navy trousers, black buckle loafers, a structured black tote, leather gloves and a double gold necklace. The commute, done properly.",
+    "occasions": [
+      "Commute",
+      "Office day",
+      "Client meeting"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Navy",
+        "img": "img/p101_1.jpg",
+        "name": "Double-Breasted Wool Coat",
+        "price": "£99.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47041448/56/00",
+        "why": "The outer layer that sets the whole look."
+      },
+      {
+        "brand": "Mango",
+        "color": "Charcoal grey",
+        "img": "img/p101_2.jpg",
+        "name": "Mock-Neck Knit Sweater",
+        "price": "£36.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37007786/95/00",
+        "why": "A soft knit layer for cold days."
+      },
+      {
+        "brand": "Mango",
+        "color": "Navy",
+        "img": "img/p101_3.jpg",
+        "name": "Straight Mid-Rise Trousers",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37095181/56/00",
+        "why": "Clean tailored trousers with a long line."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p101_4.jpg",
+        "name": "Leather Loafer with Buckle",
+        "price": "£59.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37044430/99/00",
+        "why": "Polished flats for long days on foot."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p101_5.jpg",
+        "name": "Structured Flap Tote Bag",
+        "price": "£55.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47021400/99/00",
+        "why": "Room for the day, carried by hand."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p101_6.jpg",
+        "name": "Long Tanned Leather Gloves",
+        "price": "£45.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37047906/99/00",
+        "why": "Long leather gloves for winter polish."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p101_7.jpg",
+        "name": "Mixed Double Necklace",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37086003/OR/00",
+        "why": "Jewellery worn on show over the knit."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p102",
+    "n": "TWS-P102",
+    "category": "9 to 5 Luxe",
+    "sub": "Ecru blazer & a brown dot scarf.",
+    "hero": "img/p102_model.jpg",
+    "note": "An ecru fitted blazer with a brown polka-dot scarf, wide-leg jeans, beige nubuck loafers and gold hoops. Soft neutrals for a relaxed office day.",
+    "occasions": [
+      "Casual Friday",
+      "Office day",
+      "Lunch meeting"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Ecru",
+        "img": "img/p102_1.jpg",
+        "name": "Fitted Suit Blazer",
+        "price": "£109.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37079143/05/00",
+        "why": "Sharp tailoring that makes it work-ready."
+      },
+      {
+        "brand": "Mango",
+        "color": "Brown",
+        "img": "img/p102_2.jpg",
+        "name": "Polka-Dot Print Scarf",
+        "price": "£12.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47031463/30/00",
+        "why": "A printed scarf for colour at the neck."
+      },
+      {
+        "brand": "Mango",
+        "color": "Dark blue",
+        "img": "img/p102_3.jpg",
+        "name": "High-Waisted Wideleg Jeans",
+        "price": "£39.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37004100/TO/00",
+        "why": "Denim that keeps it relaxed and wearable."
+      },
+      {
+        "brand": "Mango",
+        "color": "Beige",
+        "img": "img/p102_4.jpg",
+        "name": "Nubuck Leather Penny Loafer",
+        "price": "£59.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37061343/08/00",
+        "why": "Polished flats for long days on foot."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p102_5.jpg",
+        "name": "Hoop Earrings",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47071459/OR/00",
+        "why": "Small gold hoops for every day."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p103",
+    "n": "TWS-P103",
+    "category": "9 to 5 Luxe",
+    "sub": "Navy turtleneck & a burgundy tie.",
+    "hero": "img/p103_model.jpg",
+    "note": "A navy turtleneck with wide-leg jeans, a burgundy silk tie as a belt, a burgundy suede shopper, pointed black ankle boots and a double gold necklace. An autumn walk to the office.",
+    "occasions": [
+      "Office day",
+      "Casual Friday",
+      "City walk"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Navy",
+        "img": "img/p103_1.jpg",
+        "name": "Turtleneck Knit Sweater",
+        "price": "£27.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37031441/56/00",
+        "why": "A soft knit layer for cold days."
+      },
+      {
+        "brand": "Mango",
+        "color": "Dark blue",
+        "img": "img/p103_2.jpg",
+        "name": "High-Waisted Wideleg Jeans",
+        "price": "£39.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37004100/TO/00",
+        "why": "Denim that keeps it relaxed and wearable."
+      },
+      {
+        "brand": "Mango",
+        "color": "Burgundy",
+        "img": "img/p103_3.jpg",
+        "name": "Polka-Dot Silk Tie",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/men/ties--bow-ties-and-handkerchiefs/ties/polka-dot-silk-tie/37011361/78/00",
+        "why": "A borrowed-from-the-boys detail worn as a belt."
+      },
+      {
+        "brand": "Mango",
+        "color": "Burgundy",
+        "img": "img/p103_4.jpg",
+        "name": "Suede Leather Shopper Bag",
+        "price": "£55.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37072917/78/00",
+        "why": "Room for the day, carried by hand."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p103_5.jpg",
+        "name": "Leather Pointed Ankle Boots",
+        "price": "£79.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37047775/99/00",
+        "why": "The boot that grounds the outfit."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p103_6.jpg",
+        "name": "Mixed Double Necklace",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37086003/OR/00",
+        "why": "Jewellery worn on show over the knit."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p104",
+    "n": "TWS-P104",
+    "category": "Off-Duty Casual",
+    "sub": "Camel blazer & a denim shirt.",
+    "hero": "img/p104_model.jpg",
+    "note": "A brown wool blazer over a dark denim shirt, stirrup leggings and black Chelsea boots, with a big black shopper and brown sunglasses. Coffee in hand on a Saturday morning.",
+    "occasions": [
+      "Weekend coffee",
+      "City walk",
+      "Errands"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Dark blue",
+        "img": "img/p104_1.jpg",
+        "name": "Pocket Denim Shirt",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37045851/TO/00",
+        "why": "The collar that frames the face."
+      },
+      {
+        "brand": "Mango",
+        "color": "Brown",
+        "img": "img/p104_2.jpg",
+        "name": "Virgin Wool Blazer with Pockets",
+        "price": "£119.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47061545/09/00",
+        "why": "Sharp tailoring that makes it work-ready."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p104_3.jpg",
+        "name": "Stirrup Leggings",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47051437/99/00",
+        "why": "A slim black base that lengthens the leg."
+      },
+      {
+        "brand": "H&M",
+        "color": "Black",
+        "img": "img/p104_4.jpg",
+        "name": "Warm-Lined Chelsea Boots",
+        "price": "£37.99",
+        "url": "https://www2.hm.com/en_gb/productpage.1310102001.html",
+        "why": "The boot that grounds the outfit."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p104_5.jpg",
+        "name": "Large Shopper Bag",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47051472/99/00",
+        "why": "Room for the day, carried by hand."
+      },
+      {
+        "brand": "Mango",
+        "color": "Chocolate",
+        "img": "img/p104_6.jpg",
+        "name": "Rectangular-Frame Sunglasses",
+        "price": "£19.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47061323/32/00",
+        "why": "Dark lenses for low winter sun."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p105",
+    "n": "TWS-P105",
+    "category": "Off-Duty Casual",
+    "sub": "Black hoodie & a khaki trench.",
+    "hero": "img/p105_model.jpg",
+    "note": "A black hoodie under a khaki midi trench, stirrup leggings and Samba sneakers, with a navy cap and oval sunglasses. Easy and put-together for weekend errands.",
+    "occasions": [
+      "Weekend errands",
+      "Coffee run",
+      "City walk"
+    ],
+    "pieces": [
+      {
+        "brand": "H&M",
+        "color": "Black",
+        "img": "img/p105_1.jpg",
+        "name": "Hoodie",
+        "price": "£19.99",
+        "url": "https://www2.hm.com/en_gb/productpage.1307896001.html",
+        "why": "The easy off-duty layer under the coat."
+      },
+      {
+        "brand": "Mango",
+        "color": "Khaki",
+        "img": "img/p105_2.jpg",
+        "name": "Midi Trench Coat with Belt",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37044788/37/00",
+        "why": "The outer layer that sets the whole look."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p105_3.jpg",
+        "name": "Stirrup Leggings",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47051437/99/00",
+        "why": "A slim black base that lengthens the leg."
+      },
+      {
+        "brand": "adidas",
+        "color": "Cloud White / Core Black",
+        "img": "img/p105_4.jpg",
+        "name": "Samba OG Shoes",
+        "price": "£95.00",
+        "url": "https://www.adidas.co.uk/samba-og-shoes/B75806.html",
+        "why": "The classic sneaker with a retro edge."
+      },
+      {
+        "brand": "H&M",
+        "color": "Navy",
+        "img": "img/p105_5.jpg",
+        "name": "Embroidered-Motif Twill Cap",
+        "price": "£12.99",
+        "url": "https://www2.hm.com/en_gb/productpage.1232067072.html",
+        "why": "A casual cap for weekend errands."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p105_6.jpg",
+        "name": "Oval Sunglasses",
+        "price": "£19.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47031327/99/00",
+        "why": "Dark lenses for low winter sun."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p106",
+    "n": "TWS-P106",
+    "category": "Off-Duty Casual",
+    "sub": "Black lace collar & wide jeans.",
+    "hero": "img/p106_model.jpg",
+    "note": "A semi-sheer black lace blouse under a boat-neck ribbed sweater, wide-leg jeans, pointed black ankle boots, oval sunglasses and pearls. A weekend lunch with a feminine touch.",
+    "occasions": [
+      "Weekend lunch",
+      "Gallery visit",
+      "City walk"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p106_1.jpg",
+        "name": "Semi-Sheer Lace Blouse",
+        "price": "£45.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37027787/99/00",
+        "why": "The collar that frames the face."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p106_2.jpg",
+        "name": "Boat-Neck Ribbed Sweater",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37005882/99/00",
+        "why": "A soft knit layer for cold days."
+      },
+      {
+        "brand": "H&M",
+        "color": "Denim blue",
+        "img": "img/p106_3.jpg",
+        "name": "Wide Regular-Waist Jeans",
+        "price": "£29.99",
+        "url": "https://www2.hm.com/en_gb/productpage.1360618002.html",
+        "why": "Denim that keeps it relaxed and wearable."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p106_4.jpg",
+        "name": "Pointed-Toe Leather-Effect Ankle Boot",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47031338/99/00",
+        "why": "The boot that grounds the outfit."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p106_5.jpg",
+        "name": "Oval Sunglasses",
+        "price": "£19.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47031327/99/00",
+        "why": "Dark lenses for low winter sun."
+      },
+      {
+        "brand": "Mango",
+        "color": "White",
+        "img": "img/p106_6.jpg",
+        "name": "Mixed Pearl Necklace",
+        "price": "£22.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37094454/01/00",
+        "why": "Jewellery worn on show over the knit."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p107",
+    "n": "TWS-P107",
+    "category": "Off-Duty Casual",
+    "sub": "Khaki trench & tall rain boots.",
+    "hero": "img/p107_model.jpg",
+    "note": "A khaki midi trench over a black turtleneck, stirrup leggings and tall olive rain boots, with a black buckle shoulder bag. Ready for a rainy day in the city.",
+    "occasions": [
+      "Rainy day",
+      "Weekend errands",
+      "Country walk"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Khaki",
+        "img": "img/p107_1.jpg",
+        "name": "Midi Trench Coat with Belt",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37044788/37/00",
+        "why": "The outer layer that sets the whole look."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p107_2.jpg",
+        "name": "Turtleneck Knitted Sweater",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37017793/99/00",
+        "why": "A soft knit layer for cold days."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p107_3.jpg",
+        "name": "Stirrup Leggings",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47051437/99/00",
+        "why": "A slim black base that lengthens the leg."
+      },
+      {
+        "brand": "Hunter",
+        "color": "Dark olive",
+        "img": "img/p107_4.jpg",
+        "name": "Original Tall Wellington Boots",
+        "price": "£125.00",
+        "url": "https://hunterboots.co.uk/products/womens-original-tall-wellington-boots-wft1000rma-dov",
+        "why": "The boot that grounds the outfit."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p107_5.jpg",
+        "name": "Shoulder Bag with Pockets and Buckle",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37085171/99/00",
+        "why": "Room for the day, carried by hand."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p108",
+    "n": "TWS-P108",
+    "category": "9 to 5 Luxe",
+    "sub": "Brown pinstripe suit.",
+    "hero": "img/p108_model.jpg",
+    "note": "A brown pinstripe blazer over a fitted brown turtleneck, brown straight suit trousers, chocolate suede boots, a check tweed tote and gold hoops. Tonal brown for the office.",
+    "occasions": [
+      "Office day",
+      "Client meeting",
+      "Presentation"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Brown",
+        "img": "img/p108_1.jpg",
+        "name": "Pinstripe Blazer",
+        "price": "£59.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37074111/30/00",
+        "why": "Sharp tailoring that makes it work-ready."
+      },
+      {
+        "brand": "Mango",
+        "color": "Brown",
+        "img": "img/p108_2.jpg",
+        "name": "Fitted Turtleneck Top",
+        "price": "£17.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37097782/35/00",
+        "why": "A soft knit layer for cold days."
+      },
+      {
+        "brand": "Mango",
+        "color": "Brown",
+        "img": "img/p108_3.jpg",
+        "name": "Straight Suit Trousers",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47091457/30/00",
+        "why": "Clean tailored trousers with a long line."
+      },
+      {
+        "brand": "Mango",
+        "color": "Chocolate",
+        "img": "img/p108_4.jpg",
+        "name": "Suede Block-Heel Boots",
+        "price": "£59.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37015989/32/00",
+        "why": "The boot that grounds the outfit."
+      },
+      {
+        "brand": "Mango",
+        "color": "Brown",
+        "img": "img/p108_5.jpg",
+        "name": "Check Tweed Tote Bag",
+        "price": "£59.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47031379/30/00",
+        "why": "Room for the day, carried by hand."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p108_6.jpg",
+        "name": "Hoop Earrings",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47071459/OR/00",
+        "why": "Small gold hoops for every day."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p109",
+    "n": "TWS-P109",
+    "category": "9 to 5 Luxe",
+    "sub": "Navy blazer & grey knit midi.",
+    "hero": "img/p109_model.jpg",
+    "note": "A navy fitted blazer over a grey cardigan, a grey knitted midi skirt, black knee-high boots, a structured black tote and pearls. Soft knitwear made office-ready.",
+    "occasions": [
+      "Office day",
+      "Client meeting",
+      "After-work dinner"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Dark navy",
+        "img": "img/p109_1.jpg",
+        "name": "Fitted Suit Blazer",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47071448/69/00",
+        "why": "Sharp tailoring that makes it work-ready."
+      },
+      {
+        "brand": "Mango",
+        "color": "Grey",
+        "img": "img/p109_2.jpg",
+        "name": "Knit Cardigan with Contrast Buttons",
+        "price": "£36.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47041446/94/00",
+        "why": "A soft knit layer for cold days."
+      },
+      {
+        "brand": "Mango",
+        "color": "Grey",
+        "img": "img/p109_3.jpg",
+        "name": "Knitted Midi Skirt with Slit",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47071441/92/00",
+        "why": "A midi length that moves when she walks."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p109_4.jpg",
+        "name": "Leather Knee-High Boots",
+        "price": "£79.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37055985/99/00",
+        "why": "The boot that grounds the outfit."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p109_5.jpg",
+        "name": "Structured Flap Tote Bag",
+        "price": "£55.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47021400/99/00",
+        "why": "Room for the day, carried by hand."
+      },
+      {
+        "brand": "Mango",
+        "color": "White",
+        "img": "img/p109_6.jpg",
+        "name": "Mixed Pearl Necklace",
+        "price": "£22.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37094454/01/00",
+        "why": "Jewellery worn on show over the knit."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p110",
+    "n": "TWS-P110",
+    "category": "Off-Duty Casual",
+    "sub": "Ecru on ecru, with pearls.",
+    "hero": "img/p110_model.jpg",
+    "note": "An embroidered high-neck blouse under an ecru polo-neck sweater, ecru pleated trousers, black penny loafers and pearls. A soft all-ecru look for a winter lunch.",
+    "occasions": [
+      "Weekend lunch",
+      "Brunch",
+      "Gallery visit"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Ecru",
+        "img": "img/p110_1.jpg",
+        "name": "Embroidered High-Neck Blouse",
+        "price": "£55.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37027785/05/00",
+        "why": "The collar that frames the face."
+      },
+      {
+        "brand": "Mango",
+        "color": "Ecru",
+        "img": "img/p110_2.jpg",
+        "name": "Knitted Polo-Neck Sweater",
+        "price": "£22.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37005885/05/00",
+        "why": "A soft knit layer for cold days."
+      },
+      {
+        "brand": "Mango",
+        "color": "Ecru",
+        "img": "img/p110_3.jpg",
+        "name": "Straight-Fit Pleated Trousers",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37029214/05/00",
+        "why": "Clean tailored trousers with a long line."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p110_4.jpg",
+        "name": "Leather Penny Loafers",
+        "price": "£89.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37095148/99/00",
+        "why": "Polished flats for long days on foot."
+      },
+      {
+        "brand": "Mango",
+        "color": "White",
+        "img": "img/p110_5.jpg",
+        "name": "Mixed Pearl Necklace",
+        "price": "£22.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37094454/01/00",
+        "why": "Jewellery worn on show over the knit."
+      }
+    ],
+    "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p111",
+    "n": "TWS-P111",
+    "category": "Off-Duty Casual",
+    "sub": "Denim shirt & black blazer.",
+    "hero": "img/p111_model.jpg",
+    "note": "A denim shirt under a grey round-neck sweater and a black blazer, stirrup leggings, ribbed socks and black leather knee-high boots. Layered and polished for the weekend.",
+    "occasions": [
+      "Weekend coffee",
+      "City walk",
+      "Errands"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Medium blue",
+        "img": "img/p111_1.jpg",
+        "name": "100% Cotton Denim Shirt",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37087803/TM/00",
+        "why": "The collar that frames the face."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p111_2.jpg",
+        "name": "Straight Blazer with Flap Pockets",
+        "price": "£79.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37065853/99/00",
+        "why": "Sharp tailoring that makes it work-ready."
+      },
+      {
+        "brand": "Mango",
+        "color": "Grey",
+        "img": "img/p111_3.jpg",
+        "name": "Round-Neck Knitted Sweater",
+        "price": "£36.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37027775/92/00",
+        "why": "A soft knit layer for cold days."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p111_4.jpg",
+        "name": "Stirrup Leggings",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47051437/99/00",
+        "why": "A slim black base that lengthens the leg."
+      },
+      {
+        "brand": "Mango",
+        "color": "Charcoal",
+        "img": "img/p111_5.jpg",
+        "name": "Ribbed Socks",
+        "price": "£12.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37072935/95/00",
+        "why": "Ribbed socks peeking above the boot."
+      },
+      {
+        "brand": "H&M",
+        "color": "Black",
+        "img": "img/p111_6.jpg",
+        "name": "Leather Knee-High Boots",
+        "price": "£139.99",
+        "url": "https://www2.hm.com/en_gb/productpage.1354795001.html",
+        "why": "The boot that grounds the outfit."
+      }
+    ],
+    "validUntil": "2027-03-31"
   }
 ]
