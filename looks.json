@@ -6879,9 +6879,9 @@
     "id": "p113",
     "n": "TWS-P113",
     "category": "9 to 5 Luxe",
-    "sub": "Leather skirt, ecru turtleneck & blazer.",
+    "sub": "Leather skirt, brown blazer & burgundy.",
     "hero": "img/p113_model.jpg",
-    "note": "The black A-line leather-look midi skirt with a fine ecru ribbed turtleneck tucked in, a black fitted blazer worn open, black slingbacks, a metal-frame top-handle bag and small gold hoops. Desk to dinner in one line.",
+    "note": "The black A-line leather-look midi skirt with an ecru ribbed turtleneck, a brown blazer buttoned and belted at the waist, sheer black tights, black slingbacks, a burgundy shoulder bag and small gold hoops. Desk to dinner in one line.",
     "occasions": [
       "Office",
       "Client lunch",
@@ -6908,35 +6908,53 @@
       },
       {
         "brand": "Mango",
-        "color": "Black",
+        "color": "Brown",
         "img": "img/p113_3.jpg",
-        "name": "Fitted Suit Blazer",
-        "price": "£49.99",
-        "url": "https://shop.mango.com/gb/en/p/women/47071448/99/00",
-        "why": "A sharp single-button blazer, worn open."
+        "name": "Straight Blazer with Flap Pockets",
+        "price": "£79.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37065853/30/00",
+        "why": "Brown on black: buttoned, sharp, warm."
       },
       {
         "brand": "Mango",
         "color": "Black",
         "img": "img/p113_4.jpg",
-        "name": "Stiletto Heel Shoe",
-        "price": "£39.99",
-        "url": "https://shop.mango.com/gb/en/p/women/37027779/99/00",
-        "why": "Pointed slingbacks keep the midi length light."
+        "name": "Leather Belt with Oval Buckle",
+        "price": "£25.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37036355/99/00",
+        "why": "Cinches the blazer at the waist."
       },
       {
         "brand": "Mango",
         "color": "Black",
         "img": "img/p113_5.jpg",
-        "name": "Metal Clutch Bag",
-        "price": "£80.00",
-        "url": "https://shop.mango.com/gb/en/p/women/47081476/99/00",
-        "why": "A boxy top-handle bag with a silver frame."
+        "name": "Thin Veiled Tights",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37036361/99/00",
+        "why": "Sheer black legs with the midi."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p113_6.jpg",
+        "name": "Stiletto Heel Shoe",
+        "price": "£39.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37027779/99/00",
+        "why": "Pointed slingbacks keep the midi light."
+      },
+      {
+        "brand": "Mango",
+        "color": "Burgundy",
+        "img": "img/p113_7.jpg",
+        "name": "Shoulder Bag with Decorative Stitching",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47011358/78/00",
+        "why": "The one colour accent, with gold hardware."
       },
       {
         "brand": "Mango",
         "color": "Gold",
-        "img": "img/p113_6.jpg",
+        "img": "img/p113_8.jpg",
         "name": "Hoop Earrings",
         "price": "£15.99",
         "url": "https://shop.mango.com/gb/en/p/women/47071459/OR/00",
@@ -7098,59 +7116,59 @@
     "id": "p116",
     "n": "TWS-P116",
     "category": "9 to 5 Luxe",
-    "sub": "White shirt & cashmere on the shoulders.",
+    "sub": "Red knit over a blue shirt.",
     "hero": "img/p116_model.jpg",
-    "note": "A crisp white poplin shirt with an ecru cashmere sweater knotted over the shoulders, black pinstripe straight trousers, black penny loafers and a structured black flap tote. Monday, done properly.",
+    "note": "A red turtleneck worn slouchy over a light blue shirt, collar and cuffs out, half-tucked into navy straight trousers, black buckled slingbacks and a black metal-frame clutch under the arm. Colour for Monday.",
     "occasions": [
       "Office",
       "Meetings",
-      "Business lunch"
+      "City lunch"
     ],
     "pieces": [
       {
         "brand": "Mango",
-        "color": "White",
+        "color": "Red",
         "img": "img/p116_1.jpg",
-        "name": "Slim-Fit Poplin Shirt",
-        "price": "£25.99",
-        "url": "https://shop.mango.com/gb/en/p/women/47031427/01/00",
-        "why": "A crisp fitted white shirt, collar out."
+        "name": "Turtleneck Knit Sweater",
+        "price": "£36.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47031364/70/00",
+        "why": "Red, slouchy, sleeves pushed up."
       },
       {
         "brand": "Mango",
-        "color": "Ecru",
+        "color": "Blue",
         "img": "img/p116_2.jpg",
-        "name": "100% Cashmere Round-Neck Sweater",
-        "price": "£119.99",
-        "url": "https://shop.mango.com/gb/en/p/women/37086334/05/00",
-        "why": "Knotted over the shoulders, never worn."
+        "name": "Oversized Funnel-Neck Shirt",
+        "price": "£32.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37085879/52/00",
+        "why": "Light blue collar and cuffs peek out."
       },
       {
         "brand": "Mango",
-        "color": "Black",
+        "color": "Navy",
         "img": "img/p116_3.jpg",
-        "name": "Pinstripe Straight Suit Trousers",
-        "price": "£35.99",
-        "url": "https://shop.mango.com/gb/en/p/women/37084111/99/00",
-        "why": "Black with a fine pinstripe, straight leg."
+        "name": "Straight Suit Trousers",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47051542/56/00",
+        "why": "Navy instead of black: softer with red."
       },
       {
         "brand": "Mango",
         "color": "Black",
         "img": "img/p116_4.jpg",
-        "name": "Leather Penny Loafers",
-        "price": "£89.99",
-        "url": "https://shop.mango.com/gb/en/p/women/37095148/99/00",
-        "why": "Glossy black loafers for long days."
+        "name": "Stiletto Heel Shoe with Buckle",
+        "price": "£39.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37037777/99/00",
+        "why": "Pointed slingbacks under a long hem."
       },
       {
         "brand": "Mango",
         "color": "Black",
         "img": "img/p116_5.jpg",
-        "name": "Structured Flap Tote Bag",
-        "price": "£55.99",
-        "url": "https://shop.mango.com/gb/en/p/women/47021400/99/00",
-        "why": "Structured, gold clasp, short handle."
+        "name": "Metal Clutch Bag",
+        "price": "£80.00",
+        "url": "https://shop.mango.com/gb/en/p/women/47081476/99/00",
+        "why": "A boxy clutch, tucked under the arm."
       }
     ]
   },
@@ -7160,7 +7178,7 @@
     "category": "Studio Noir",
     "sub": "Long brown coat, all black under.",
     "hero": "img/p117_model.jpg",
-    "note": "A long chocolate double-breasted wool-blend coat over an all-black base: a chunky black turtleneck, wide pleated black trousers, pointed black ankle boots and a black bucket bag. Brown on black, nothing else.",
+    "note": "A long chocolate double-breasted wool-blend coat over an all-black base: a chunky black turtleneck with a gold maxi chain, wide pleated black trousers and pointed black ankle boots. Brown on black, nothing else.",
     "occasions": [
       "City walk",
       "Gallery",
@@ -7205,12 +7223,12 @@
       },
       {
         "brand": "Mango",
-        "color": "Black",
+        "color": "Gold",
         "img": "img/p117_5.jpg",
-        "name": "Faux-Leather Bucket Handbag",
-        "price": "£29.99",
-        "url": "https://shop.mango.com/gb/en/p/women/37083316/99/00",
-        "why": "A soft black bucket on a short strap."
+        "name": "Maxi Chain Necklace",
+        "price": "£17.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37054445/OR/00",
+        "why": "A chunky gold chain over the black turtleneck."
       }
     ],
     "validUntil": "2027-02-15"
