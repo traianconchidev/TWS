@@ -6804,5 +6804,75 @@
       }
     ],
     "validUntil": "2027-03-31"
+  },
+  {
+    "id": "p112",
+    "n": "TWS-P112",
+    "category": "Off-Duty Casual",
+    "sub": "Navy cable knit & cream wide-leg.",
+    "hero": "img/p112_model.jpg",
+    "note": "A navy cable-knit sweater tucked into cream wide-leg denim with a chocolate leather belt, chocolate penny loafers, a chocolate bucket bag and small gold hoops. Saturday morning at the flower market.",
+    "occasions": [
+      "Weekend market",
+      "Coffee run",
+      "City walk"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Dark navy",
+        "img": "img/p112_1.jpg",
+        "name": "Braided Knitted Sweater",
+        "price": "£36.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37004081/56/00",
+        "why": "The navy cable knit that anchors the look."
+      },
+      {
+        "brand": "Mango",
+        "color": "Ecru",
+        "img": "img/p112_2.jpg",
+        "name": "Wide Leg Denim Trousers with Stitching",
+        "price": "£22.99",
+        "url": "https://shop.mango.com/gb/en/p/women/17014103/05/00",
+        "why": "Cream wide-leg denim, long and fluid."
+      },
+      {
+        "brand": "Mango",
+        "color": "Chocolate",
+        "img": "img/p112_3.jpg",
+        "name": "100% Bovine Leather Belt",
+        "price": "£22.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37062906/32/00",
+        "why": "Marks the waist over the tucked knit."
+      },
+      {
+        "brand": "Mango",
+        "color": "Chocolate",
+        "img": "img/p112_4.jpg",
+        "name": "Leather Penny Loafers",
+        "price": "£89.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37095148/32/00",
+        "why": "Polished loafers for a weekend walk."
+      },
+      {
+        "brand": "Mango",
+        "color": "Chocolate",
+        "img": "img/p112_5.jpg",
+        "name": "Bucket Bag with Buckle",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37064103/32/00",
+        "why": "Roomy enough for the market run."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p112_6.jpg",
+        "name": "Hoop Earrings",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47071459/OR/00",
+        "why": "Small gold hoops for every day."
+      }
+    ],
+    "validUntil": "2027-02-15"
   }
 ]
