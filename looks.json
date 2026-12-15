@@ -7381,5 +7381,92 @@
         "why": "Stacked gold bangles on the other."
       }
     ]
+  },
+  {
+    "id": "p120",
+    "n": "TWS-P120",
+    "category": "Off-Duty",
+    "sub": "Double denim & a navy blazer.",
+    "hero": "img/p120_model.jpg",
+    "note": "A fine black turtleneck under a long dark denim shirt buttoned only at the top, dark wide-leg jeans with a silver maxi-buckle belt, a navy double-breasted blazer with pushed-up sleeves, pointed black ankle boots, a silver cuff and silver hoops. Denim, done sharp.",
+    "occasions": [
+      "City walk",
+      "Creative office",
+      "Weekend lunch"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Dark denim",
+        "img": "img/p120_1.jpg",
+        "name": "Denim Shirt with Flap Pockets",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37085878/TS/00",
+        "why": "Long, dark, buttoned only at the top."
+      },
+      {
+        "brand": "Mango",
+        "color": "Dark denim",
+        "img": "img/p120_2.jpg",
+        "name": "Wide-Leg Washed-Effect Jeans",
+        "price": "£25.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37052892/TS/00",
+        "why": "Dark wide legs to match the shirt."
+      },
+      {
+        "brand": "Mango",
+        "color": "Navy",
+        "img": "img/p120_3.jpg",
+        "name": "Double-Breasted Suit Blazer",
+        "price": "£99.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37085864/56/00",
+        "why": "Navy over denim, sleeves pushed up."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p120_4.jpg",
+        "name": "Turtleneck Knitted Sweater",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37017793/99/00",
+        "why": "A fine black turtleneck underneath."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p120_5.jpg",
+        "name": "Leather Pointed Ankle Boots",
+        "price": "£79.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37047775/99/00",
+        "why": "Pointed toes under a long hem."
+      },
+      {
+        "brand": "Mango",
+        "color": "Silver",
+        "img": "img/p120_6.jpg",
+        "name": "Rigid Bracelet with Relief",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37071397/PL/00",
+        "why": "A silver cuff over the sleeve."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p120_7.jpg",
+        "name": "Thin Belt with Maxi-Buckle",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37092537/99/00",
+        "why": "A big silver buckle at the waist."
+      },
+      {
+        "brand": "Mango",
+        "color": "Silver",
+        "img": "img/p120_8.jpg",
+        "name": "Hoop Earrings",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47071459/PL/00",
+        "why": "Silver hoops to match the cuff."
+      }
+    ]
   }
 ]
