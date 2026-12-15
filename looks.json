@@ -6879,9 +6879,9 @@
     "id": "p113",
     "n": "TWS-P113",
     "category": "9 to 5 Luxe",
-    "sub": "Leather skirt, brown blazer & burgundy.",
+    "sub": "Leather skirt, belted blazer & burgundy.",
     "hero": "img/p113_model.jpg",
-    "note": "The black A-line leather-look midi skirt with an ecru ribbed turtleneck, a brown blazer buttoned and belted at the waist, sheer black tights, black slingbacks, a burgundy shoulder bag and small gold hoops. Desk to dinner in one line.",
+    "note": "The black A-line leather-look midi skirt with an ecru ribbed turtleneck, a black blazer buttoned and belted at the waist, sheer black tights, black slingbacks, black leather gloves, a burgundy shoulder bag and small gold hoops. Desk to dinner in one line.",
     "occasions": [
       "Office",
       "Client lunch",
@@ -6908,12 +6908,12 @@
       },
       {
         "brand": "Mango",
-        "color": "Brown",
+        "color": "Black",
         "img": "img/p113_3.jpg",
-        "name": "Straight Blazer with Flap Pockets",
-        "price": "£79.99",
-        "url": "https://shop.mango.com/gb/en/p/women/37065853/30/00",
-        "why": "Brown on black: buttoned, sharp, warm."
+        "name": "Fitted Suit Blazer",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47071448/99/00",
+        "why": "Buttoned and belted: sharp, long sleeves."
       },
       {
         "brand": "Mango",
@@ -6959,6 +6959,15 @@
         "price": "£15.99",
         "url": "https://shop.mango.com/gb/en/p/women/47071459/OR/00",
         "why": "Small gold hoops, nothing more."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p113_9.jpg",
+        "name": "Bow Leather Gloves",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37027908/99/00",
+        "why": "Black leather gloves with a tiny bow."
       }
     ],
     "validUntil": "2026-12-20"
