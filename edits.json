@@ -1736,5 +1736,18 @@
     ]
    }
   ]
+ },
+ {
+  "slug": "one-leather-skirt-three-ways",
+  "type": "guide",
+  "eyebrow": "Winter Edit",
+  "title": "1 Leather Skirt, 3 Ways",
+  "intro": "One black A-line leather-look midi skirt, three winter days: an ecru turtleneck and blazer for work, grey wool and a long coat for the weekend, burgundy satin and sheer tights for dinner.",
+  "hero": "img/ce_leatherskirt3ways.jpg",
+  "lookIds": [
+   "p113",
+   "p114",
+   "p115"
+  ]
  }
 ]
