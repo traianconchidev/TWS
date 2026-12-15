@@ -7275,5 +7275,84 @@
         "why": "Gold tassels that move with her."
       }
     ]
+  },
+  {
+    "id": "p119",
+    "n": "TWS-P119",
+    "category": "Studio Noir",
+    "sub": "Black velvet trousers & gold.",
+    "hero": "img/p119_model.jpg",
+    "note": "A fine black turtleneck tucked into black velvet trousers, black ankle-strap sandals, a small black flap bag on a gold chain, sculptural gold earrings and stacked gold bracelets on both wrists. The office party, minus the blazer.",
+    "occasions": [
+      "Office party",
+      "Gallery opening",
+      "Cocktails"
+    ],
+    "validUntil": "2026-12-20",
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p119_1.jpg",
+        "name": "Turtleneck Knitted Sweater",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37017793/99/00",
+        "why": "A fine black turtleneck: the quiet base."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p119_2.jpg",
+        "name": "Velvet Suit Trousers",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37088284/99/00",
+        "why": "Black velvet, full length: evening in one piece."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p119_3.jpg",
+        "name": "Strappy Heeled Sandals",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37073873/99/00",
+        "why": "Ankle-strap sandals keep it light."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p119_4.jpg",
+        "name": "Crossbody Bag with Flap",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37092555/99/00",
+        "why": "A small flap bag on a gold chain."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p119_5.jpg",
+        "name": "Relief Earrings",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37017804/OR/00",
+        "why": "Sculptural gold at the ears."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p119_6.jpg",
+        "name": "Rigid Bracelet with Relief",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37071397/OR/00",
+        "why": "A gold cuff on one wrist."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p119_7.jpg",
+        "name": "Mixed Bracelet Set",
+        "price": "£17.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47091495/OR/00",
+        "why": "Stacked gold bangles on the other."
+      }
+    ]
   }
 ]
