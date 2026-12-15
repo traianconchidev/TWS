@@ -6949,9 +6949,9 @@
     "id": "p114",
     "n": "TWS-P114",
     "category": "Off-Duty",
-    "sub": "Leather skirt, grey knit & long coat.",
+    "sub": "Leather skirt, grey cardigan & gold.",
     "hero": "img/p114_model.jpg",
-    "note": "The same black leather-look midi skirt with a heather grey brushed wool jumper, a long charcoal double-breasted coat, flat black knee-high riding boots, a big black tote and a chunky charcoal scarf. Weekend in grey and black.",
+    "note": "The black leather-look midi skirt with a heather grey wool cardigan buttoned up and worn as a top, a gold snake chain, pointed stiletto knee boots, a black croc-effect shoulder bag, oval sunglasses and black leather gloves. No coat, all attitude.",
     "occasions": [
       "Weekend walk",
       "Coffee run",
@@ -6969,48 +6969,57 @@
       },
       {
         "brand": "Mango",
-        "color": "Dark heather grey",
+        "color": "Medium heather grey",
         "img": "img/p114_2.jpg",
-        "name": "100% Brushed Wool Jumper",
+        "name": "100% Wool Cardigan with Buttons",
         "price": "£89.99",
-        "url": "https://shop.mango.com/gb/en/p/women/37006341/96/00",
-        "why": "Soft brushed wool, loosely tucked at the front."
+        "url": "https://shop.mango.com/gb/en/p/women/47091360/94/00",
+        "why": "Buttoned all the way and tucked in: a cardigan worn as a top."
       },
       {
         "brand": "Mango",
-        "color": "Grey",
+        "color": "Black",
         "img": "img/p114_3.jpg",
-        "name": "Double-Breasted Wool Coat",
-        "price": "£229.99",
-        "url": "https://shop.mango.com/gb/en/p/women/37086342/92/00",
-        "why": "Long enough to cover the skirt; worn open."
+        "name": "High Stiletto Heel Boot",
+        "price": "£79.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37045986/99/00",
+        "why": "Pointed stiletto knee boots make the midi modern."
       },
       {
         "brand": "Mango",
         "color": "Black",
         "img": "img/p114_4.jpg",
-        "name": "Leather High Boots",
-        "price": "£169.99",
-        "url": "https://shop.mango.com/gb/en/p/women/37045990/99/00",
-        "why": "Flat riding boots meet the hem: no gap, no cold."
+        "name": "Croc-Effect Leather-Look Shoulder Bag",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47061366/99/00",
+        "why": "A sleek croc shoulder bag, tucked under the arm."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p114_5.jpg",
+        "name": "Snake Chain Necklace",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37097801/OR/00",
+        "why": "A gold snake chain over grey knit."
       },
       {
         "brand": "Mango",
         "color": "Black",
-        "img": "img/p114_5.jpg",
-        "name": "Shopper Bag",
-        "price": "£29.99",
-        "url": "https://shop.mango.com/gb/en/p/women/27051342/99/00",
-        "why": "A big black tote for the whole day."
+        "img": "img/p114_6.jpg",
+        "name": "Oval-Frame Sunglasses",
+        "price": "£19.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47061323/99/00",
+        "why": "Slim black ovals, the off-duty finish."
       },
       {
         "brand": "Mango",
-        "color": "Charcoal",
-        "img": "img/p114_6.jpg",
-        "name": "Plain Knitted Scarf",
-        "price": "£25.99",
-        "url": "https://shop.mango.com/gb/en/p/women/37097775/95/00",
-        "why": "Chunky charcoal knit, wrapped once."
+        "color": "Black",
+        "img": "img/p114_7.jpg",
+        "name": "Bow Leather Gloves",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37027908/99/00",
+        "why": "Black leather gloves with a tiny bow."
       }
     ],
     "validUntil": "2026-12-20"
@@ -7205,5 +7214,66 @@
       }
     ],
     "validUntil": "2027-02-15"
+  },
+  {
+    "id": "p118",
+    "n": "TWS-P118",
+    "category": "Studio Noir",
+    "sub": "Champagne satin & black cashmere.",
+    "hero": "img/p118_model.jpg",
+    "note": "A champagne satin bias-cut midi skirt with a lace hem under a black cashmere sweater, black jewelled slingbacks, a small black croc bag held like a clutch and gold tassel earrings. Holiday dinner, quietly.",
+    "occasions": [
+      "Holiday dinner",
+      "Restaurant",
+      "Theatre"
+    ],
+    "validUntil": "2026-12-20",
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Ecru",
+        "img": "img/p118_1.jpg",
+        "name": "Satin Lace Skirt",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47061531/05/00",
+        "why": "Champagne satin cut on the bias, with a lace hem."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p118_2.jpg",
+        "name": "100% Cashmere Round-Neck Sweater",
+        "price": "£119.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37086334/99/00",
+        "why": "Black cashmere softens the satin."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p118_3.jpg",
+        "name": "Jewel-Heel Shoes",
+        "price": "£59.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47021353/99/00",
+        "why": "Slingbacks with a jewelled buckle: the evening detail."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p118_4.jpg",
+        "name": "Croco Crossbody Bag",
+        "price": "£25.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47081364/99/00",
+        "why": "Small croc bag with a gold bar, held like a clutch."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p118_5.jpg",
+        "name": "Dangling Tassel Earrings",
+        "price": "£17.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47021475/OR/00",
+        "why": "Gold tassels that move with her."
+      }
+    ]
   }
 ]
