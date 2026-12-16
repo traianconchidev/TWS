@@ -7468,5 +7468,66 @@
         "why": "Silver hoops to match the cuff."
       }
     ]
+  },
+  {
+    "id": "p121",
+    "n": "TWS-P121",
+    "category": "Studio Noir",
+    "sub": "Burgundy leather & black knit.",
+    "hero": "img/p121_model.jpg",
+    "note": "A burgundy leather-look midi slip skirt with a black lace hem, a fine black funnel-neck knit tucked in, black pointed pumps, a small black metallic-thread bag and chunky gold earrings. Cocktail hour, quietly.",
+    "occasions": [
+      "Cocktail bar",
+      "Dinner",
+      "New Year’s Eve"
+    ],
+    "validUntil": "2026-12-31",
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Burgundy",
+        "img": "img/p121_1.jpg",
+        "name": "Faux Leather Skirt with Lace Trim",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47061479/78/00",
+        "why": "Burgundy leather-look with a black lace hem."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p121_2.jpg",
+        "name": "Knitted Sweater with Perkins Neck",
+        "price": "£26.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37017778/99/00",
+        "why": "A fine black knit, tucked in."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p121_3.jpg",
+        "name": "Pointed-Toe Heeled Shoe",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47051336/99/00",
+        "why": "Classic black pointed pumps."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p121_4.jpg",
+        "name": "Metallic-Thread Handbag",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47031361/99/00",
+        "why": "A small black bag with a soft sparkle."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p121_5.jpg",
+        "name": "Rectangular Earrings",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47091449/OR/00",
+        "why": "Chunky gold at the ears."
+      }
+    ]
   }
 ]
