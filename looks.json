@@ -7732,7 +7732,7 @@
         "color": "Black",
         "img": "img/p124_2.jpg",
         "name": "Washed-Look Twill Cap",
-        "price": "$19.99",
+        "price": "$17.99",
         "url": "https://www2.hm.com/en_us/productpage.1382083001.html",
         "why": "A washed black cap under the hood."
       },
@@ -8039,7 +8039,7 @@
         "color": "Black",
         "img": "img/p128_2.jpg",
         "name": "Washed-Look Twill Cap",
-        "price": "$19.99",
+        "price": "$17.99",
         "url": "https://www2.hm.com/en_us/productpage.1382083001.html",
         "why": "A washed black cap."
       },
@@ -8096,6 +8096,94 @@
         "price": "£49.99",
         "url": "https://shop.mango.com/gb/en/p/women/37027907/99/00",
         "why": "Long black gloves under the sleeves."
+      }
+    ]
+  },
+  {
+    "id": "p129",
+    "n": "TWS-P129",
+    "category": "Off-Duty",
+    "sub": "Padded vest, leggings & lug boots.",
+    "hero": "img/p129_model.jpg",
+    "note": "A black padded nylon vest worn open over a black sweater and a white shirt hem, black leggings, black lug-sole ankle boots, plain black leather gloves, a washed black cap and rectangular sunglasses. A coffee walk in the mountains.",
+    "occasions": [
+      "Mountain weekend",
+      "Coffee walk",
+      "Travel day"
+    ],
+    "validUntil": "2027-02-15",
+    "pieces": [
+      {
+        "brand": "H&M",
+        "color": "Black",
+        "img": "img/p129_1.jpg",
+        "name": "Washed-Look Twill Cap",
+        "price": "$17.99",
+        "url": "https://www2.hm.com/en_us/productpage.1382083001.html",
+        "why": "A washed black cap."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p129_2.jpg",
+        "name": "Rectangular Acetate Sunglasses",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37039139/99/00",
+        "why": "Black rectangular frames."
+      },
+      {
+        "brand": "H&M",
+        "color": "Black",
+        "img": "img/p129_3.jpg",
+        "name": "Padded Nylon Vest",
+        "price": "$23.99",
+        "url": "https://www2.hm.com/en_us/productpage.1346361003.html",
+        "why": "Matte black, stand collar, worn open."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p129_4.jpg",
+        "name": "100% Cashmere Round-Neck Sweater",
+        "price": "£119.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37086334/99/00",
+        "why": "A fitted black cashmere crew."
+      },
+      {
+        "brand": "Mango",
+        "color": "White",
+        "img": "img/p129_5.jpg",
+        "name": "Slim-Fit Poplin Shirt",
+        "price": "£25.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47031427/01/00",
+        "why": "A white hem and collar peeking out."
+      },
+      {
+        "brand": "H&M",
+        "color": "Black",
+        "img": "img/p129_6.jpg",
+        "name": "Cotton Leggings",
+        "price": "$10.99",
+        "url": "https://www2.hm.com/en_us/productpage.1304480001.html",
+        "why": "Simple black leggings."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p129_7.jpg",
+        "name": "Faux Leather Ankle Boot with Round Toe",
+        "price": "£59.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37056326/99/00",
+        "why": "Round toe, chunky lug sole, flat."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p129_8.jpg",
+        "name": "Long Tanned Leather Gloves",
+        "price": "£45.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37047906/99/00",
+        "why": "Plain black leather gloves."
       }
     ]
   }
