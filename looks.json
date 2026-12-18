@@ -7529,5 +7529,179 @@
         "why": "Chunky gold at the ears."
       }
     ]
+  },
+  {
+    "id": "p122",
+    "n": "TWS-P122",
+    "category": "Off-Duty",
+    "sub": "White shirt & light wide-leg jeans.",
+    "hero": "img/p122_model.jpg",
+    "note": "A crisp white poplin shirt with the collar open and sleeves rolled, tucked into light-blue high-waisted wide-leg jeans with a black oval-buckle belt, black strappy kitten heels, a black bowling bag and small gold hoops. A Sunday in the country.",
+    "occasions": [
+      "Weekend",
+      "Country lunch",
+      "City stroll"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "White",
+        "img": "img/p122_1.jpg",
+        "name": "Slim-Fit Poplin Shirt",
+        "price": "£25.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47031427/01/00",
+        "why": "Crisp white, collar open, sleeves rolled."
+      },
+      {
+        "brand": "Mango",
+        "color": "Light blue",
+        "img": "img/p122_2.jpg",
+        "name": "Danila High-Waisted Wide Leg Jeans",
+        "price": "£39.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37051370/TM/00",
+        "why": "Light-wash, high waist, wide leg."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p122_3.jpg",
+        "name": "Oval Buckle Belt",
+        "price": "£9.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37024424/99/00",
+        "why": "A black belt with a silver oval buckle."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p122_4.jpg",
+        "name": "Kitten Heel Sandals with Straps",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37011341/99/00",
+        "why": "Strappy kitten heels peek under the hem."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p122_5.jpg",
+        "name": "Bowling Bag with Flap",
+        "price": "£39.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47021399/99/00",
+        "why": "A structured black bag with a short handle."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p122_6.jpg",
+        "name": "Hoop Earrings",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47071459/OR/00",
+        "why": "Small gold hoops."
+      }
+    ]
+  },
+  {
+    "id": "p123",
+    "n": "TWS-P123",
+    "category": "9 to 5 Luxe",
+    "sub": "The headband: brown, cream & gold.",
+    "hero": "img/p123_model.jpg",
+    "note": "A thin black satin headband with long loose hair, a black high-neck top, a brown herringbone blazer over the shoulders, cream straight trousers, brown suede backless loafers, gold square earrings, a gold snake chain, stacked gold bracelets, tortoiseshell sunglasses and a small black top-handle bag. Old money, park café.",
+    "occasions": [
+      "Coffee in the park",
+      "Brunch",
+      "Office Friday"
+    ],
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p123_1.jpg",
+        "name": "Set of 3 Satin Headbands",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37037920/99/00",
+        "why": "A thin black headband, barely there."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p123_2.jpg",
+        "name": "Fitted High-Neck T-Shirt",
+        "price": "£17.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47041412/99/00",
+        "why": "A black high neck under everything."
+      },
+      {
+        "brand": "Mango",
+        "color": "Brown",
+        "img": "img/p123_3.jpg",
+        "name": "Tailored Wool Blazer",
+        "price": "£89.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37078640/30/00",
+        "why": "Brown herringbone, worn over the shoulders."
+      },
+      {
+        "brand": "Mango",
+        "color": "Cream",
+        "img": "img/p123_4.jpg",
+        "name": "Straight Suit Trousers",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47051542/05/00",
+        "why": "Cream straight legs, long and clean."
+      },
+      {
+        "brand": "Mango",
+        "color": "Brown",
+        "img": "img/p123_5.jpg",
+        "name": "Backless Suede Loafer",
+        "price": "£79.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37034102/32/00",
+        "why": "Brown suede slip-on loafers."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p123_6.jpg",
+        "name": "Square Earrings",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47011464/OR/00",
+        "why": "Sculptural gold squares."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p123_7.jpg",
+        "name": "Snake Chain Necklace",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37097801/OR/00",
+        "why": "A gold snake chain over black."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p123_8.jpg",
+        "name": "Mixed Bracelet Set",
+        "price": "£17.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47091495/OR/00",
+        "why": "Stacked gold bracelets."
+      },
+      {
+        "brand": "Mango",
+        "color": "Tortoiseshell",
+        "img": "img/p123_9.jpg",
+        "name": "Oval-Frame Sunglasses",
+        "price": "£19.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47021329/32/00",
+        "why": "Tortoiseshell ovals pushed up on the head."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p123_10.jpg",
+        "name": "Faux-Leather Handbag",
+        "price": "£59.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37019143/99/00",
+        "why": "A small black top-handle bag."
+      }
+    ]
   }
 ]
