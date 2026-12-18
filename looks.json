@@ -7861,5 +7861,84 @@
         "why": "A long gold drop over the knit."
       }
     ]
+  },
+  {
+    "id": "p126",
+    "n": "TWS-P126",
+    "category": "Off-Duty",
+    "sub": "Fair Isle knit & black satin maxi.",
+    "hero": "img/p126_model.jpg",
+    "note": "An oversized grey Fair Isle jacquard sweater over a white poplin shirt with big collar and cuffs out, tucked into a long black satin skirt with a lace hem, a silver-buckle belt, black heeled ankle boots, oval sunglasses and a black leather fringed bag under the arm.",
+    "occasions": [
+      "City walk",
+      "Lunch",
+      "Weekend"
+    ],
+    "validUntil": "2027-02-15",
+    "pieces": [
+      {
+        "brand": "H&M",
+        "color": "Dark grey melange",
+        "img": "img/p126_1.jpg",
+        "name": "Oversized Jacquard-Knit Sweater",
+        "price": "$39.99",
+        "url": "https://www2.hm.com/en_us/productpage.1366452003.html",
+        "why": "Grey Fair Isle with a cream zigzag yoke, worn oversized."
+      },
+      {
+        "brand": "Mango",
+        "color": "White",
+        "img": "img/p126_2.jpg",
+        "name": "Slim-Fit Poplin Shirt",
+        "price": "£25.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47031427/01/00",
+        "why": "Big white collar and cuffs out."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p126_3.jpg",
+        "name": "Satin Lace Skirt",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47061531/99/00",
+        "why": "Long black satin with a lace hem."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p126_4.jpg",
+        "name": "Leather Belt with Metal Detail",
+        "price": "£25.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47041547/99/00",
+        "why": "A silver buckle at the waist."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p126_5.jpg",
+        "name": "Pointed Heel Ankle Boot",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47072009/99/00",
+        "why": "Black heeled ankle boots."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p126_6.jpg",
+        "name": "Oval-Frame Sunglasses",
+        "price": "£19.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47061323/99/00",
+        "why": "Slim black ovals."
+      },
+      {
+        "brand": "Zara",
+        "color": "Black",
+        "img": "img/p126_7.jpg",
+        "name": "Fringed Handbag",
+        "price": "£29.99",
+        "url": "https://www.zara.com/uk/en/fringed-handbag-p16077810.html",
+        "why": "Black leather fringe, tucked under the arm."
+      }
+    ]
   }
 ]
