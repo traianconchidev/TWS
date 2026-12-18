@@ -7703,5 +7703,163 @@
         "why": "A small black top-handle bag."
       }
     ]
+  },
+  {
+    "id": "p124",
+    "n": "TWS-P124",
+    "category": "Off-Duty",
+    "sub": "Knit hood, cap & long black coat.",
+    "hero": "img/p124_model.jpg",
+    "note": "A charcoal mohair knit hood pulled over a washed black cap, black oval sunglasses, a long black oversized double-breasted coat with the sleeves pushed up, long black leather gloves, pale wide-leg jeans, black block-heel ankle boots and a black structured tote. The winter coffee run.",
+    "occasions": [
+      "Coffee run",
+      "City walk",
+      "Weekend"
+    ],
+    "validUntil": "2027-02-15",
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Charcoal",
+        "img": "img/p124_1.jpg",
+        "name": "Knitted Balaclava",
+        "price": "£17.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47061352/95/00",
+        "why": "A fluffy knit hood pulled over the cap."
+      },
+      {
+        "brand": "H&M",
+        "color": "Black",
+        "img": "img/p124_2.jpg",
+        "name": "Washed-Look Twill Cap",
+        "price": "$19.99",
+        "url": "https://www2.hm.com/en_us/productpage.1382083001.html",
+        "why": "A washed black cap under the hood."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p124_3.jpg",
+        "name": "Handmade Oversized Wool Coat",
+        "price": "£139.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47051340/99/00",
+        "why": "Long, black, oversized, sleeves pushed up."
+      },
+      {
+        "brand": "Mango",
+        "color": "Light blue",
+        "img": "img/p124_4.jpg",
+        "name": "Wide Leg Mid-Rise Jeans",
+        "price": "£19.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37031379/TC/00",
+        "why": "Pale wide legs against all that black."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p124_5.jpg",
+        "name": "Structured Flap Tote Bag",
+        "price": "£55.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47021400/99/00",
+        "why": "Black leather with a gold clasp."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p124_6.jpg",
+        "name": "Leather Long Gloves",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37027907/99/00",
+        "why": "Long black leather gloves."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p124_7.jpg",
+        "name": "Block-Heel Ankle Boots",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47001346/99/00",
+        "why": "Black ankle boots under the hem."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p124_8.jpg",
+        "name": "Oval-Frame Sunglasses",
+        "price": "£19.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47061323/99/00",
+        "why": "Slim black ovals."
+      }
+    ]
+  },
+  {
+    "id": "p125",
+    "n": "TWS-P125",
+    "category": "Studio Noir",
+    "sub": "White coat, stirrup leggings & burgundy.",
+    "hero": "img/p125_model.jpg",
+    "note": "A long off-white wool coat worn off the shoulders over a white waffle-knit jumper tucked on one side into black stirrup leggings, glossy burgundy patent slingbacks, a burgundy patent clutch and a long gold drop pendant. Winter white, one accent.",
+    "occasions": [
+      "City lunch",
+      "Gallery",
+      "Weekend"
+    ],
+    "validUntil": "2027-02-15",
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Off-white",
+        "img": "img/p125_1.jpg",
+        "name": "Handmade Wool Coat with Belt",
+        "price": "£149.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37046739/06/00",
+        "why": "Long off-white wool, worn off the shoulders."
+      },
+      {
+        "brand": "Mango",
+        "color": "White",
+        "img": "img/p125_2.jpg",
+        "name": "Waffle Knit Jumper",
+        "price": "£46.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47031447/02/00",
+        "why": "White waffle knit, tucked on one side."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p125_3.jpg",
+        "name": "Stirrup Leggings",
+        "price": "£29.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47051437/99/00",
+        "why": "Black stirrups: the long clean line."
+      },
+      {
+        "brand": "Mango",
+        "color": "Burgundy",
+        "img": "img/p125_4.jpg",
+        "name": "Patent Heeled Shoes",
+        "price": "£39.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47091328/78/00",
+        "why": "Glossy burgundy slingbacks."
+      },
+      {
+        "brand": "Mango",
+        "color": "Burgundy",
+        "img": "img/p125_5.jpg",
+        "name": "Crossbody Bag with Flap",
+        "price": "£22.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47021397/78/00",
+        "why": "Burgundy patent, held as a clutch."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p125_6.jpg",
+        "name": "Drop Pendant Necklace",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47092561/OR/00",
+        "why": "A long gold drop over the knit."
+      }
+    ]
   }
 ]
