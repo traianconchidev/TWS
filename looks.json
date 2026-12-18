@@ -7940,5 +7940,163 @@
         "why": "Black leather fringe, tucked under the arm."
       }
     ]
+  },
+  {
+    "id": "p127",
+    "n": "TWS-P127",
+    "category": "Off-Duty",
+    "sub": "Red knit, double denim & brown.",
+    "hero": "img/p127_model.jpg",
+    "note": "A red knitted polo sweater worn oversized and half-tucked over a boxy dark denim shirt and a chocolate turtleneck, an indigo denim pencil skirt, dark brown knee-high boots and a gold cuff. Espresso at the window.",
+    "occasions": [
+      "Coffee",
+      "Weekend",
+      "City walk"
+    ],
+    "validUntil": "2027-02-15",
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Red",
+        "img": "img/p127_1.jpg",
+        "name": "Knitted Polo-Neck Sweater",
+        "price": "£36.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37017787/70/00",
+        "why": "Red, oversized, half-tucked, sleeves pushed up."
+      },
+      {
+        "brand": "H&M",
+        "color": "Dark brown",
+        "img": "img/p127_2.jpg",
+        "name": "Turtleneck Sweater",
+        "price": "$15.99",
+        "url": "https://www2.hm.com/en_us/productpage.1176748024.html",
+        "why": "A chocolate turtleneck at the neck and wrists."
+      },
+      {
+        "brand": "COS",
+        "color": "Dark blue",
+        "img": "img/p127_3.jpg",
+        "name": "Boxy Short-Sleeved Denim Shirt",
+        "price": "€89",
+        "url": "https://www.cos.com/en-ie/women/womenswear/shirts/shortsleeveshirts/product/boxy-short-sleeved-denim-shirt-dark-blue-1323003001",
+        "why": "Dark denim collar layered over the knit."
+      },
+      {
+        "brand": "COS",
+        "color": "Indigo",
+        "img": "img/p127_4.jpg",
+        "name": "Denim Pencil Skirt",
+        "price": "€89",
+        "url": "https://www.cos.com/en-ie/women/womenswear/skirts/midlength/product/denim-pencil-skirt-indigo-1286798001",
+        "why": "A long indigo denim pencil skirt."
+      },
+      {
+        "brand": "H&M",
+        "color": "Dark brown",
+        "img": "img/p127_5.jpg",
+        "name": "Knee-High Boots",
+        "price": "$67.99",
+        "url": "https://www2.hm.com/en_us/productpage.1367250002.html",
+        "why": "Dark brown knee boots with a slim heel."
+      },
+      {
+        "brand": "Mango",
+        "color": "Gold",
+        "img": "img/p127_6.jpg",
+        "name": "Rigid Bracelet with Relief",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37071397/OR/00",
+        "why": "A gold cuff on the wrist."
+      }
+    ]
+  },
+  {
+    "id": "p128",
+    "n": "TWS-P128",
+    "category": "Off-Duty",
+    "sub": "Grey blazer, cap & riding boots.",
+    "hero": "img/p128_model.jpg",
+    "note": "An oversized grey wool blazer over a black turtleneck and a grey studded mini skirt, sheer black tights, glossy black knee-high boots, long black leather gloves, a washed black cap and a big soft black shopper. Arms crossed, head down.",
+    "occasions": [
+      "City walk",
+      "Gallery",
+      "Weekend"
+    ],
+    "validUntil": "2027-02-15",
+    "pieces": [
+      {
+        "brand": "Mango",
+        "color": "Grey",
+        "img": "img/p128_1.jpg",
+        "name": "Wool Suit Blazer",
+        "price": "£109.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37056364/92/00",
+        "why": "Grey wool, worn oversized."
+      },
+      {
+        "brand": "H&M",
+        "color": "Black",
+        "img": "img/p128_2.jpg",
+        "name": "Washed-Look Twill Cap",
+        "price": "$19.99",
+        "url": "https://www2.hm.com/en_us/productpage.1382083001.html",
+        "why": "A washed black cap."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p128_3.jpg",
+        "name": "Turtleneck Knit Sweater",
+        "price": "£27.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37031441/99/00",
+        "why": "A black turtleneck underneath."
+      },
+      {
+        "brand": "Mango",
+        "color": "Grey",
+        "img": "img/p128_4.jpg",
+        "name": "Studded Short Skirt",
+        "price": "£12.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37065854/92/00",
+        "why": "A grey mini peeking out below the blazer."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p128_5.jpg",
+        "name": "Thin Veiled Tights",
+        "price": "£15.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37036361/99/00",
+        "why": "Sheer black legs."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p128_6.jpg",
+        "name": "Leather High Boots",
+        "price": "£199.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37055989/99/00",
+        "why": "Glossy black knee boots, wide shaft."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p128_7.jpg",
+        "name": "Large Shopper Bag",
+        "price": "£35.99",
+        "url": "https://shop.mango.com/gb/en/p/women/47094045/99/00",
+        "why": "A big soft black shopper."
+      },
+      {
+        "brand": "Mango",
+        "color": "Black",
+        "img": "img/p128_8.jpg",
+        "name": "Leather Long Gloves",
+        "price": "£49.99",
+        "url": "https://shop.mango.com/gb/en/p/women/37027907/99/00",
+        "why": "Long black gloves under the sleeves."
+      }
+    ]
   }
 ]
